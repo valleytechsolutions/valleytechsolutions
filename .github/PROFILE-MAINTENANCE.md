@@ -4,13 +4,17 @@ The README keeps the animated Valleytech / Black Wire banner, guide preview, pro
 
 ## YouTube updates
 
-`Latest YouTube uploads` runs every six hours at minute 17 and can be started manually from Actions. Changes to its workflow, updater or tests also run it; generated README/cache commits do not retrigger it. It reads the public channel feed; it does not upload or publish videos.
+`Profile stats and latest uploads` runs every six hours at minute 17 and can be started manually from Actions. Changes to its workflow, updaters or tests also run it; generated data commits do not retrigger it. It reads the public channel feed; it does not upload or publish videos.
 
 YouTube intermittently returns HTTP 404 for a working channel feed. The old workflow had no retries and reported these brief outages as failures. YouTube also emits a UC-less channel ID at feed level and the full UC-prefixed ID in video entries. Both exact forms of our configured channel are accepted; other channels are rejected. The updater uses four bounded attempts, validates the channel and video identifiers, escapes titles and changes only the marked video block. The first link is now on a separate line from its marker, fixing the raw Markdown that previously appeared on the profile.
 
 If the feed is unavailable, the last good list stays in place. Runs within 72 hours of the last successful check finish with a warning and a step summary. If the outage lasts longer, the job fails so persistent problems still get attention. No notification preferences are disabled. `assets/youtube.json` records the public feed's last successful check and entries.
 
 Run `python3 -m unittest discover -s tests` before changing the updater. The workflow runs these tests too. README marker/configuration errors fail immediately, and concurrent refreshes are serialized.
+
+## GitHub stats
+
+`scripts/update_stats.py` reads the public GitHub profile and every page of its owned repositories. The strip counts followers, original public repositories, and the stars and forks those repositories have received. The leaderboard shows the six most-starred originals. Ties share a rank and appear alphabetically. An incomplete API response preserves the previous stats. Each updater can publish its latest data when the other service is down.
 
 ## Visuals and links
 

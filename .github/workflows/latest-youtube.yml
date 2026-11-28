@@ -1,4 +1,4 @@
-name: Latest YouTube uploads
+name: Profile stats and latest uploads
 
 on:
   schedule:
@@ -9,6 +9,8 @@ on:
       - .github/workflows/latest-youtube.yml
       - scripts/update_youtube.py
       - tests/test_youtube.py
+      - scripts/update_stats.py
+      - tests/test_stats.py
   workflow_dispatch:
 
 permissions:
@@ -24,17 +26,28 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - name: Test feed parsing and outage recovery
+      - name: Test profile updaters
         run: python3 -m unittest discover -s tests
+      - name: Refresh GitHub counters and rankings
+        id: stats
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stats.py
       - name: Refresh uploads with retries and last-good fallback
+        id: youtube
+        continue-on-error: true
         run: python3 scripts/update_youtube.py
       - name: Commit verified profile data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets/youtube.json
+          git add README.md assets/youtube.json assets/github-stats.svg assets/github-stats-mobile.svg
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: refresh latest uploads'
+            git commit -m 'chore: refresh profile data'
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      - name: Report refresh failures
+        if: steps.stats.outcome == 'failure' || steps.youtube.outcome == 'failure'
+        run: exit 1
