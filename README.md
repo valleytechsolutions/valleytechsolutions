@@ -64,7 +64,12 @@ Search ESP32, Arduino, Raspberry Pi, RP2040/RP2350, displays and sensors by boar
 ## `> ./dragon-detector --flash`
 
 <p align="center">
-  <a href="https://valleytechsolutions.github.io/Dragon-Detector-Flasher/"><img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/dragon-detector-radar.svg" width="100%" alt="Open the Dragon Detector web flasher. An amber radar sweep circles the orange Dragon Detector logo."/></a>
+  <a href="https://valleytechsolutions.github.io/Dragon-Detector-Flasher/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/dragon-detector-radar-still.png"/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/dragon-detector-radar.svg" width="100%" alt="Open the Dragon Detector web flasher. An amber radar sweep circles the orange Dragon Detector logo."/>
+    </picture>
+  </a>
 </p>
 
 Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your ESP32 watch or handheld.
