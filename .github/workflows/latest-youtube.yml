@@ -11,6 +11,8 @@ on:
       - tests/test_youtube.py
       - scripts/update_stats.py
       - tests/test_stats.py
+      - scripts/update_contributions.py
+      - tests/test_contributions.py
   workflow_dispatch:
 
 permissions:
@@ -34,6 +36,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_stats.py
+      - name: Refresh public upstream pull requests
+        id: contributions
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.update_contributions
       - name: Refresh uploads with retries and last-good fallback
         id: youtube
         continue-on-error: true
@@ -49,5 +57,5 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Report refresh failures
-        if: steps.stats.outcome == 'failure' || steps.youtube.outcome == 'failure'
+        if: steps.stats.outcome == 'failure' || steps.contributions.outcome == 'failure' || steps.youtube.outcome == 'failure'
         run: exit 1

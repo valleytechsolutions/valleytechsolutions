@@ -15,11 +15,22 @@
 
 <!-- STATS:END -->
 
+<a name="socials"></a>
+
+<p align="center">
+  <a href="https://www.youtube.com/@Valleytechsolutions"><img src="https://img.shields.io/badge/YouTube-171c1c?style=for-the-badge&amp;logo=youtube&amp;logoColor=ff5555" alt="YouTube"/></a>
+  <a href="https://www.instagram.com/valleytechsolutions"><img src="https://img.shields.io/badge/Instagram-171c1c?style=for-the-badge&amp;logo=instagram&amp;logoColor=ffa0c7" alt="Instagram"/></a>
+  <a href="https://www.tiktok.com/@valleytechsolutions"><img src="https://img.shields.io/badge/TikTok-171c1c?style=for-the-badge&amp;logo=tiktok&amp;logoColor=70edec" alt="TikTok"/></a>
+  <a href="https://discord.gg/SRnGRJJDkM"><img src="https://img.shields.io/badge/Discord-171c1c?style=for-the-badge&amp;logo=discord&amp;logoColor=abb4ff" alt="Discord"/></a>
+  <a href="https://www.patreon.com/cw/ValleytechSolutions"><img src="https://img.shields.io/badge/Patreon-89391f?style=for-the-badge&amp;logo=patreon&amp;logoColor=fff4e9" alt="Patreon"/></a>
+</p>
+
 <p align="center">
   <a href="#user-content-bwm-guide">BWM Guide</a> ·
   <a href="#user-content-dragon-detector">Dragon Detector</a> ·
   <a href="#user-content-quartermaster">Quartermaster</a> ·
   <a href="#user-content-arsenal">Most starred</a> ·
+  <a href="#user-content-contributions">Contributions</a> ·
   <a href="#user-content-toolchain">Toolchain</a> ·
   <a href="#user-content-youtube">YouTube</a> ·
   <a href="#user-content-telemetry">Telemetry</a>
@@ -52,7 +63,11 @@ Search ESP32, Arduino, Raspberry Pi, RP2040/RP2350, displays and sensors by boar
 
 ## `> ./dragon-detector --flash`
 
-Wi-Fi and Bluetooth signal radar, RSSI tracking and custom image badges for ESP32 handhelds and watches.
+<p align="center">
+  <a href="https://valleytechsolutions.github.io/Dragon-Detector-Flasher/"><img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/dragon-detector-radar.svg" width="100%" alt="Open the Dragon Detector web flasher. An amber radar sweep circles the orange Dragon Detector logo."/></a>
+</p>
+
+Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your ESP32 watch or handheld.
 
 **[Web flasher](https://valleytechsolutions.github.io/Dragon-Detector-Flasher/)** · [Badge Studio](https://valleytech-dragon-detector.pages.dev/#studio) · [Source & supported boards](https://github.com/valleytechsolutions/Dragon-Detector) · [Tested capabilities](https://github.com/valleytechsolutions/Dragon-Detector/blob/main/docs/VALIDATION.md)
 
@@ -108,6 +123,34 @@ Wi-Fi and Bluetooth signal radar, RSSI tracking and custom image badges for ESP3
 | [Black Wire Pinouts](https://github.com/valleytechsolutions/black-wire-pinouts) | Board pinouts and manufacturer references |
 
 </details>
+
+<a name="contributions"></a>
+
+## `> git log --oneline` · Contributions
+
+<!-- CONTRIBUTIONS:START -->
+
+[**10 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+
+<details>
+<summary>Open pull requests</summary>
+
+<ul>
+<li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
+<li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/411">hak5/wifipineapplepager-payloads#411</a> · Add Quartermaster: Wi-Fi, Bluetooth and LoRa mesh wardriver</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/114">7h30th3r0n3/Raspyjack#114</a> · Launch Quartermaster wardriving on CardputerZero and Waveshare handhelds</li>
+<li><a href="https://github.com/BruceDevices/firmware/pull/3057">BruceDevices/firmware#3057</a> · Add Heltec WiFi LoRa 32 V4-R8 Expansion Kit V2 support</li>
+</ul>
+
+</details>
+
+<!-- CONTRIBUTIONS:END -->
+
+| Merged contribution | Pull request |
+| --- | --- |
+| Quartermaster 1.2.12 for the CardputerZero AppStore | [CardputerZero/packages #1003](https://github.com/CardputerZero/packages/pull/1003) |
+| Biscuit, JCMK and Piglet wardriving node modes for The POOM | [The-POOM/the_poom #54](https://github.com/The-POOM/the_poom/pull/54) |
+| Heltec WiFi LoRa 32 Expansion Kit V2 touchscreen and SD support | [bmorcelli/Launcher #471](https://github.com/bmorcelli/Launcher/pull/471) |
 
 <a name="toolchain"></a>
 
@@ -166,6 +209,6 @@ Wi-Fi and Bluetooth signal radar, RSSI tracking and custom image badges for ESP3
 
 ### I love your face.
 
-[Shop](https://valleytechsolutions.tech) · [YouTube](https://www.youtube.com/@valleytechsolutions) · [TikTok](https://tiktok.com/@valleytechsolutions) · [Instagram](https://instagram.com/valleytechsolutions) · [Patreon](https://patreon.com/valleytechsolutions) · [Black Wire Militia Discord](https://discord.gg/Uk7tmwrv7j) · [Email](mailto:collab@yourpalkal.com)
+[Shop](https://valleytechsolutions.tech) · [Email](mailto:collab@yourpalkal.com) · [Socials & Patreon ↑](#user-content-socials)
 
 </div>

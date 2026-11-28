@@ -16,6 +16,10 @@ Run `python3 -m unittest discover -s tests` before changing the updater. The wor
 
 `scripts/update_stats.py` reads the public GitHub profile and every page of its owned repositories. The strip counts followers, original public repositories, and the stars and forks those repositories have received. The leaderboard shows the six most-starred originals. Ties share a rank and appear alphabetically. An incomplete API response preserves the previous stats. Each updater can publish its latest data when the other service is down.
 
+## Contributions
+
+The Contributions block uses GitHub's public pull request search for work authored by this account in other owners' repositories. The counters open those searches directly. The expandable list shows the most recently updated open pull request from up to four distinct repositories. Run `python3 -m scripts.update_contributions` from the repository root to refresh it. An unavailable or incomplete search preserves the last published block. The featured merged contributions are selected in the README.
+
 ## Visuals and links
 
 The guide preview is a real app screenshot. Refresh it when the app layout changes. The banner honors reduced-motion preferences; original logos remain unchanged. Social links, badges and the contribution snake remain in place. GitHub renders the Markdown, so verify the published profile after an edit, including the first YouTube link.
