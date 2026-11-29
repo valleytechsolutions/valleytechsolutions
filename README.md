@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="415 stars and 42 forks received across 23 original public repositories. 216 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="415 stars and 42 forks received across 24 original public repositories. 216 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -138,11 +138,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-PocketCHIP">Quartermaster-PocketCHIP</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/ARGONs-Quartermaster">ARGONs-Quartermaster</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 0 |
+| <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 0 |
 
@@ -154,16 +156,16 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**10 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**10 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**10 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
 
 <ul>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/411">hak5/wifipineapplepager-payloads#411</a> · Add Quartermaster: Wi-Fi, Bluetooth and LoRa mesh wardriver</li>
+<li><a href="https://github.com/skizzophrenic/SquachWatch-CYD/pull/170">skizzophrenic/SquachWatch-CYD#170</a> · Add Seeed Studio Wio Tracker L2 Pro support</li>
+<li><a href="https://github.com/bmorcelli/Launcher/pull/495">bmorcelli/Launcher#495</a> · Wio Tracker L2: fix idle dimming and shutdown on the L2 Pro</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/114">7h30th3r0n3/Raspyjack#114</a> · Launch Quartermaster wardriving on CardputerZero and Waveshare handhelds</li>
-<li><a href="https://github.com/BruceDevices/firmware/pull/3057">BruceDevices/firmware#3057</a> · Add Heltec WiFi LoRa 32 V4-R8 Expansion Kit V2 support</li>
 </ul>
 
 </details>
@@ -202,11 +204,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=SOyO1iToSRo">Luckfox Pico 86 #waveshare #luckfox</a> <sub>2026-11-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=RXaeXXYIF6g">Keebdeck Basic By SolderParty #solderparty</a> <sub>2026-11-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=gsEGcPt-fss">Tips for Soldering A Halehound Fire Weasel #diy #soldering #esp32 #halehound</a> <sub>2026-11-28</sub></li>
 <li><a href="https://www.youtube.com/watch?v=-fSU1_6VoCw">Join Me For Chats n stuff</a> <sub>2026-11-28</sub></li>
 <li><a href="https://www.youtube.com/watch?v=F1jNlTpmvMg">Hak5 Pineapple Pager Cohnter surveillance Toolkit - Quartermaster #hak5 #wardriving</a> <sub>2026-11-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=BiG6vxrYKBg">The Crypt by GrimDark.US #esp32 #wardriving</a> <sub>2026-11-28</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

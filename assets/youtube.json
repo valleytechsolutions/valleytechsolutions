@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-11-29T03:43:07.871599+00:00",
+  "checked": "2026-11-29T07:24:25.340811+00:00",
   "entries": [
+    {
+      "id": "SOyO1iToSRo",
+      "title": "Luckfox Pico 86 #waveshare #luckfox",
+      "published": "2026-11-29T05:00:36+00:00"
+    },
     {
       "id": "RXaeXXYIF6g",
       "title": "Keebdeck Basic By SolderParty #solderparty",
@@ -21,11 +26,6 @@
       "id": "F1jNlTpmvMg",
       "title": "Hak5 Pineapple Pager Cohnter surveillance Toolkit - Quartermaster #hak5 #wardriving",
       "published": "2026-11-28T14:00:14+00:00"
-    },
-    {
-      "id": "BiG6vxrYKBg",
-      "title": "The Crypt by GrimDark.US #esp32 #wardriving",
-      "published": "2026-11-28T11:00:19+00:00"
     }
   ]
 }

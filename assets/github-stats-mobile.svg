@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="224" viewBox="0 0 400 224" role="img" aria-labelledby="stats-title">
-  <title id="stats-title">415 stars and 42 forks received across 23 original public repositories. 216 GitHub followers.</title>
+  <title id="stats-title">415 stars and 42 forks received across 24 original public repositories. 216 GitHub followers.</title>
   <rect x="0.5" y="0.5" width="399" height="223" rx="10" fill="#080e0c" stroke="#385145"/>
   <path d="M200 23v66m0 46v66M20 112h360" stroke="#34493d"/>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
@@ -9,7 +9,7 @@
     <text x="22" y="89" fill="#d2ddd5" font-size="17">Stars received</text>
   </g>
   <g transform="translate(200 0)">
-    <text x="21" y="59" fill="#74ebe1" font-size="38" font-weight="700">23</text>
+    <text x="21" y="59" fill="#74ebe1" font-size="38" font-weight="700">24</text>
     <path transform="translate(161 29)" d="M5 3h14v18H6a2 2 0 0 1 0-4h13M5 3v16M9 7h6" fill="none" stroke="#74ebe1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="22" y="89" fill="#d2ddd5" font-size="17">Original repos</text>
   </g>
