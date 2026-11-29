@@ -58,8 +58,6 @@
 
 Search ESP32, Arduino, Raspberry Pi, RP2040/RP2350, displays and sensors by board, manufacturer or processor. Open original pinouts with their source and revision, check power data in the Power Desk, or save references offline.
 
-<a href="https://valleytech-black-wire-guide.pages.dev/"><img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/guide-preview.png" width="100%" alt="Black Wire board library showing manufacturer filters, pinout previews and the Power Desk"/></a>
-
 <sub>Coverage varies by board. Original diagrams retain their creators’ credits and rights.</sub>
 
 </div>

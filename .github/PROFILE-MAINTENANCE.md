@@ -1,6 +1,6 @@
 # Profile maintenance
 
-The README keeps the animated Valleytech / Black Wire banner, guide preview, project links and latest uploads. Keep all links public and never add private repository details or credentials.
+The README keeps the animated Valleytech / Black Wire banner, clickable guide pinout banner, project links and latest uploads. Keep all links public and never add private repository details or credentials.
 
 ## YouTube updates
 
@@ -22,4 +22,4 @@ The Contributions block uses GitHub's public pull request search for work author
 
 ## Visuals and links
 
-The guide preview is a real app screenshot. Refresh it when the app layout changes. The banner honors reduced-motion preferences; original logos remain unchanged. Social links, badges and the contribution snake remain in place. GitHub renders the Markdown, so verify the published profile after an edit, including the first YouTube link.
+The banner honors reduced-motion preferences; original logos remain unchanged. Social links, badges and the contribution snake remain in place. GitHub renders the Markdown, so verify the published profile after an edit, including the first YouTube link.
