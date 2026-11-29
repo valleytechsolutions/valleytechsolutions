@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-11-28T21:23:15.783160+00:00",
+  "checked": "2026-11-29T03:43:07.871599+00:00",
   "entries": [
+    {
+      "id": "RXaeXXYIF6g",
+      "title": "Keebdeck Basic By SolderParty #solderparty",
+      "published": "2026-11-29T00:00:10+00:00"
+    },
     {
       "id": "gsEGcPt-fss",
       "title": "Tips for Soldering A Halehound Fire Weasel #diy #soldering #esp32 #halehound",
@@ -21,11 +26,6 @@
       "id": "BiG6vxrYKBg",
       "title": "The Crypt by GrimDark.US #esp32 #wardriving",
       "published": "2026-11-28T11:00:19+00:00"
-    },
-    {
-      "id": "EZW8cHznE6U",
-      "title": "Quartermaster Payload For Hak5 Pager #wardriving",
-      "published": "2026-11-28T05:00:24+00:00"
     }
   ]
 }

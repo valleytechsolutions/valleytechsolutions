@@ -157,8 +157,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/411">hak5/wifipineapplepager-payloads#411</a> · Add Quartermaster: Wi-Fi, Bluetooth and LoRa mesh wardriver</li>
+<li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
 <li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/114">7h30th3r0n3/Raspyjack#114</a> · Launch Quartermaster wardriving on CardputerZero and Waveshare handhelds</li>
 <li><a href="https://github.com/BruceDevices/firmware/pull/3057">BruceDevices/firmware#3057</a> · Add Heltec WiFi LoRa 32 V4-R8 Expansion Kit V2 support</li>
 </ul>
@@ -199,11 +199,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=RXaeXXYIF6g">Keebdeck Basic By SolderParty #solderparty</a> <sub>2026-11-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=gsEGcPt-fss">Tips for Soldering A Halehound Fire Weasel #diy #soldering #esp32 #halehound</a> <sub>2026-11-28</sub></li>
 <li><a href="https://www.youtube.com/watch?v=-fSU1_6VoCw">Join Me For Chats n stuff</a> <sub>2026-11-28</sub></li>
 <li><a href="https://www.youtube.com/watch?v=F1jNlTpmvMg">Hak5 Pineapple Pager Cohnter surveillance Toolkit - Quartermaster #hak5 #wardriving</a> <sub>2026-11-28</sub></li>
 <li><a href="https://www.youtube.com/watch?v=BiG6vxrYKBg">The Crypt by GrimDark.US #esp32 #wardriving</a> <sub>2026-11-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=EZW8cHznE6U">Quartermaster Payload For Hak5 Pager #wardriving</a> <sub>2026-11-28</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
