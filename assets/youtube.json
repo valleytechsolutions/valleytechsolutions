@@ -1,31 +1,31 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-11-29T07:24:25.340811+00:00",
+  "checked": "2026-11-29T20:29:14.669713+00:00",
   "entries": [
+    {
+      "id": "l84i1WsBhDM",
+      "title": "Seeed Studio L2 Pro Launcher Firmware by Bmorcelli #esp32 #seeed",
+      "published": "2026-11-29T20:00:32+00:00"
+    },
+    {
+      "id": "hzpmHuKKj6I",
+      "title": "Seeed Studio L2 Pro is here and WOW #SEEED #Lora",
+      "published": "2026-11-29T17:00:15+00:00"
+    },
+    {
+      "id": "t-HN5zQA2oU",
+      "title": "Awok Dualband GNSS USB Dongle #wardriving #gps",
+      "published": "2026-11-29T14:00:02+00:00"
+    },
+    {
+      "id": "twWzzedLCR8",
+      "title": "Pico Lipo #pimoroni #pico #lipo",
+      "published": "2026-11-29T11:00:00+00:00"
+    },
     {
       "id": "SOyO1iToSRo",
       "title": "Luckfox Pico 86 #waveshare #luckfox",
       "published": "2026-11-29T05:00:36+00:00"
-    },
-    {
-      "id": "RXaeXXYIF6g",
-      "title": "Keebdeck Basic By SolderParty #solderparty",
-      "published": "2026-11-29T00:00:10+00:00"
-    },
-    {
-      "id": "gsEGcPt-fss",
-      "title": "Tips for Soldering A Halehound Fire Weasel #diy #soldering #esp32 #halehound",
-      "published": "2026-11-28T19:50:14+00:00"
-    },
-    {
-      "id": "-fSU1_6VoCw",
-      "title": "Join Me For Chats n stuff",
-      "published": "2026-11-28T16:03:16+00:00"
-    },
-    {
-      "id": "F1jNlTpmvMg",
-      "title": "Hak5 Pineapple Pager Cohnter surveillance Toolkit - Quartermaster #hak5 #wardriving",
-      "published": "2026-11-28T14:00:14+00:00"
     }
   ]
 }

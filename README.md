@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="415 stars and 42 forks received across 24 original public repositories. 216 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="419 stars and 42 forks received across 24 original public repositories. 218 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -112,12 +112,12 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | Public repository | Stars |
 | --- | ---: |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 54 |
-| <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 51 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 40 |
+| <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 42 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 38 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
-| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 32 |
+| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 33 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 31 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 23 |
@@ -156,7 +156,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**10 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**10 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**11 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**9 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
@@ -164,8 +164,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 <ul>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/411">hak5/wifipineapplepager-payloads#411</a> · Add Quartermaster: Wi-Fi, Bluetooth and LoRa mesh wardriver</li>
 <li><a href="https://github.com/skizzophrenic/SquachWatch-CYD/pull/170">skizzophrenic/SquachWatch-CYD#170</a> · Add Seeed Studio Wio Tracker L2 Pro support</li>
-<li><a href="https://github.com/bmorcelli/Launcher/pull/495">bmorcelli/Launcher#495</a> · Wio Tracker L2: fix idle dimming and shutdown on the L2 Pro</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/114">7h30th3r0n3/Raspyjack#114</a> · Launch Quartermaster wardriving on CardputerZero and Waveshare handhelds</li>
 </ul>
 
 </details>
@@ -204,11 +204,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=l84i1WsBhDM">Seeed Studio L2 Pro Launcher Firmware by Bmorcelli #esp32 #seeed</a> <sub>2026-11-29</sub></li>
+<li><a href="https://www.youtube.com/watch?v=hzpmHuKKj6I">Seeed Studio L2 Pro is here and WOW #SEEED #Lora</a> <sub>2026-11-29</sub></li>
+<li><a href="https://www.youtube.com/watch?v=t-HN5zQA2oU">Awok Dualband GNSS USB Dongle #wardriving #gps</a> <sub>2026-11-29</sub></li>
+<li><a href="https://www.youtube.com/watch?v=twWzzedLCR8">Pico Lipo #pimoroni #pico #lipo</a> <sub>2026-11-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=SOyO1iToSRo">Luckfox Pico 86 #waveshare #luckfox</a> <sub>2026-11-29</sub></li>
-<li><a href="https://www.youtube.com/watch?v=RXaeXXYIF6g">Keebdeck Basic By SolderParty #solderparty</a> <sub>2026-11-29</sub></li>
-<li><a href="https://www.youtube.com/watch?v=gsEGcPt-fss">Tips for Soldering A Halehound Fire Weasel #diy #soldering #esp32 #halehound</a> <sub>2026-11-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=-fSU1_6VoCw">Join Me For Chats n stuff</a> <sub>2026-11-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=F1jNlTpmvMg">Hak5 Pineapple Pager Cohnter surveillance Toolkit - Quartermaster #hak5 #wardriving</a> <sub>2026-11-28</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
