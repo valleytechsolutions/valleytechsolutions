@@ -25,11 +25,14 @@ class StatsTests(unittest.TestCase):
         first[0] = repo(0, name="a-source", stargazers_count=6)
         first[1] = repo(1, private=True, name="secret")
         first[2] = repo(2, owner={"login": "other"})
+        first[3] = repo(3, name="most-starred-fork", fork=True, stargazers_count=50)
         second = [repo(100, name="Z-source", stargazers_count=6), repo(101, stargazers_count=9)]
         with patch.object(stats, "get_json", side_effect=[account, first, second]) as get_json:
             projects, followers = stats.fetch_stats()
         self.assertIn("page=2", get_json.call_args.args[0])
-        self.assertEqual([row[0] for row in projects], ["Repo-101", "a-source", "Z-source"])
+        self.assertEqual(len(projects), 100)
+        self.assertEqual([repo.name for repo in projects[:4]],
+                         ["most-starred-fork", "Repo-101", "a-source", "Z-source"])
         svg, mobile, embed = stats.render_counters(projects, followers)
         title = ET.fromstring(svg).findtext("{http://www.w3.org/2000/svg}title")
         self.assertEqual(title, "21 stars and 6 forks received across 3 original public repositories. 216 GitHub followers.")
@@ -42,14 +45,17 @@ class StatsTests(unittest.TestCase):
         self.assertIn(f'srcset="{stats.ASSETS}/github-stats-mobile.svg"', embed)
         self.assertIn(f'src="{stats.ASSETS}/github-stats.svg"', embed)
         ranking = stats.render_ranking(projects)
-        self.assertEqual(ranking.count("\n| 2 |"), 2)
+        self.assertEqual(ranking.count('<a href="'), account["public_repos"])
+        self.assertIn('most-starred-fork</a> <sub>fork</sub> | 50 |', ranking)
+        self.assertIn('Repo-101</a> | 9 |', ranking)
+        self.assertNotIn("Repo-002", ranking)
         self.assertNotIn("secret", ranking)
 
-    def test_ranking_stops_at_six(self):
-        ranking = stats.render_ranking([(f"Project-{i}", 10 - i, 0) for i in range(8)])
-        self.assertIn("Project-5", ranking)
-        self.assertNotIn("Project-6", ranking)
-        self.assertIn(stats.RANKING, ranking)
+    def test_ranking_links_every_project_in_order_including_zero_stars(self):
+        projects = [stats.Repository(f"Project-{i}", 10 - i, 0, False) for i in range(11)]
+        rows = stats.render_ranking(projects).splitlines()[2:]
+        self.assertEqual(rows, [f'| <a href="{stats.PROFILE}/Project-{i}">Project-{i}</a> | {10 - i} |'
+                                for i in range(11)])
 
     def test_update_preserves_other_sections_and_line_endings(self):
         original = "KEEP\r\n<!-- STATS:START -->old<!-- STATS:END -->\r\nKEEP\r\n<!-- STARS:START -->old<!-- STARS:END -->\r\nKEEP"
@@ -58,7 +64,8 @@ class StatsTests(unittest.TestCase):
             (root / "assets").mkdir()
             readme = root / "README.md"
             readme.write_bytes(original.encode())
-            with patch.object(stats, "ROOT", root), patch.object(stats, "fetch_stats", return_value=([("One", 1, 0)], 1)):
+            projects = [stats.Repository("One", 1, 0, False)]
+            with patch.object(stats, "ROOT", root), patch.object(stats, "fetch_stats", return_value=(projects, 1)):
                 stats.main()
                 first = readme.read_bytes()
                 stats.main()

@@ -5,10 +5,10 @@
 <!-- STATS:START -->
 
 <p align="center">
-  <a href="https://github.com/valleytechsolutions?tab=repositories&amp;type=source&amp;sort=stargazers">
+  <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="412 stars and 40 forks received across 23 original public repositories. 216 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="415 stars and 42 forks received across 23 original public repositories. 216 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -29,7 +29,7 @@
   <a href="#user-content-bwm-guide">BWM Guide</a> ·
   <a href="#user-content-dragon-detector">Dragon Detector</a> ·
   <a href="#user-content-quartermaster">Quartermaster</a> ·
-  <a href="#user-content-arsenal">Most starred</a> ·
+  <a href="#user-content-repositories">All repositories</a> ·
   <a href="#user-content-contributions">Contributions</a> ·
   <a href="#user-content-toolchain">Toolchain</a> ·
   <a href="#user-content-youtube">YouTube</a> ·
@@ -42,18 +42,23 @@
 
 <div align="center">
 
-<a href="https://valleytech-black-wire-guide.pages.dev/"><img src="https://valleytech-profile.pages.dev/assets/bwm-logo.png" width="64" alt="Black Wire logo"/></a>
-
 ### The Black Wire Maker's Technical Reference Guide
+
+<a href="https://valleytech-black-wire-guide.pages.dev/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/bwm-guide-pinout-still.png"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/bwm-guide-pinout.svg" width="100%" alt="Open the Black Wire Maker’s Technical Reference Guide. Five traces light up on a Raspberry Pi Pico pinout."/>
+  </picture>
+</a>
 
 **[2,793 board and device listings](https://valleytech-black-wire-guide.pages.dev/wiki/boards/)** · **[617 maker records](https://valleytech-black-wire-guide.pages.dev/wiki/modules/)** · **4,567 board reference entries**<br/>
 <sub>Collection 2026.11.3</sub>
 
+**[Open the guide](https://valleytech-black-wire-guide.pages.dev/)** · [Wiki](https://valleytech-black-wire-guide.pages.dev/wiki/) · [Windows / Linux DEB](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide/releases/latest) · [Pinout collection](https://github.com/valleytechsolutions/black-wire-pinouts) · [Source](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide)
+
 Search ESP32, Arduino, Raspberry Pi, RP2040/RP2350, displays and sensors by board, manufacturer or processor. Open original pinouts with their source and revision, check power data in the Power Desk, or save references offline.
 
 <a href="https://valleytech-black-wire-guide.pages.dev/"><img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/guide-preview.png" width="100%" alt="Black Wire board library showing manufacturer filters, pinout previews and the Power Desk"/></a>
-
-**[Open the guide](https://valleytech-black-wire-guide.pages.dev/)** · [Wiki](https://valleytech-black-wire-guide.pages.dev/wiki/) · [Windows / Linux DEB](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide/releases/latest) · [Pinout collection](https://github.com/valleytechsolutions/black-wire-pinouts) · [Source](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide)
 
 <sub>Coverage varies by board. Original diagrams retain their creators’ credits and rights.</sub>
 
@@ -95,39 +100,50 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 ## `> ls ./arsenal`
 
-### Most starred
+<a name="repositories"></a>
+
+### All repositories by stars
 
 <!-- STARS:START -->
 
-| Rank | Original public repository | Stars | Forks |
-| ---: | --- | ---: | ---: |
-| 1 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 54 | 8 |
-| 2 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 51 | 1 |
-| 3 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 40 | 5 |
-| 4 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 38 | 6 |
-| 5 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 34 | 5 |
-| 5 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 | 3 |
-
-[All original repositories by stars](https://github.com/valleytechsolutions?tab=repositories&type=source&sort=stargazers)
+| Public repository | Stars |
+| --- | ---: |
+| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 54 |
+| <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 51 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 40 |
+| <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 38 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 34 |
+| <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
+| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 32 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 31 |
+| <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
+| <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 23 |
+| <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 14 |
+| <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 11 |
+| <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
+| <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 6 |
+| <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
+| <a href="https://github.com/valleytechsolutions/HackerPhone">HackerPhone</a> | 4 |
+| <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 4 |
+| <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 3 |
+| <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/Launcher">Launcher</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/Raspyjack">Raspyjack</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-PocketCHIP">Quartermaster-PocketCHIP</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 0 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
+| <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 0 |
+| <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 0 |
+| <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 0 |
 
 <!-- STARS:END -->
-
-<details>
-<summary>Project directory</summary>
-
-| Project | Hardware / software |
-| --- | --- |
-| [Dash-Chan](https://github.com/valleytechsolutions/Dash-Chan) | StackChan virtual pet, GPS wardriving and passive signal alerts · [Flasher & Avatar Studio](https://valleytech-dash-chan.pages.dev/) |
-| [Dragon Detector](https://github.com/valleytechsolutions/Dragon-Detector) | Wi-Fi/BLE radar and custom badges · [Flasher](https://valleytechsolutions.github.io/Dragon-Detector-Flasher/) |
-| [HackerPhone](https://github.com/valleytechsolutions/HackerPhone) | Phone services and Wi-Fi/BLE tools for MakerPhone 2 |
-| [Q-Marauder](https://github.com/valleytechsolutions/Q-Marauder) | Debian wireless console for Arduino UNO Q |
-| [CardConverter](https://github.com/valleytechsolutions/CardConverter) | RF hotswap board for Cardputer ADV |
-| [PALPack](https://github.com/valleytechsolutions/PALPack) | Cardputer ADV expansion with XIAO ESP32-C5 and GPS |
-| [Flock-Noir](https://github.com/valleytechsolutions/Flock-Noir) | Infrared camera detection and GPS logging · [Flasher](https://valleytech-flock-noir.pages.dev/) |
-| [Skid-Detector](https://github.com/valleytechsolutions/Skid-Detector) | ESP32 nightlight with wireless alerts |
-| [Black Wire Pinouts](https://github.com/valleytechsolutions/black-wire-pinouts) | Board pinouts and manufacturer references |
-
-</details>
 
 <a name="contributions"></a>
 

@@ -14,7 +14,7 @@ Run `python3 -m unittest discover -s tests` before changing the updater. The wor
 
 ## GitHub stats
 
-`scripts/update_stats.py` reads the public GitHub profile and every page of its owned repositories. The strip counts followers, original public repositories, and the stars and forks those repositories have received. The leaderboard shows the six most-starred originals. Ties share a rank and appear alphabetically. An incomplete API response preserves the previous stats. Each updater can publish its latest data when the other service is down.
+`scripts/update_stats.py` reads the public GitHub profile and every page of its owned repositories. The strip counts followers, original public repositories, and the stars and forks those repositories have received. The directory includes every owned public repository, labels forks, and sorts by descending stars with alphabetical ties. An incomplete API response preserves the previous stats. Each updater can publish its latest data when the other service is down.
 
 ## Contributions
 

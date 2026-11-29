@@ -1,10 +1,11 @@
-"""Refresh the profile counters and the six most-starred public source repositories."""
+"""Refresh the profile counters and the complete public repository list."""
 
 import html
 import json
 import os
 from pathlib import Path
 import re
+from typing import NamedTuple
 import urllib.request
 
 
@@ -12,8 +13,15 @@ ROOT = Path(__file__).resolve().parents[1]
 OWNER = "valleytechsolutions"
 PROFILE = f"https://github.com/{OWNER}"
 API = f"https://api.github.com/users/{OWNER}"
-RANKING = PROFILE + "?tab=repositories&type=source&sort=stargazers"
+RANKING = PROFILE + "?tab=repositories&sort=stargazers"
 ASSETS = f"https://raw.githubusercontent.com/{OWNER}/{OWNER}/main/assets"
+
+
+class Repository(NamedTuple):
+    name: str
+    stars: int
+    forks: int
+    is_fork: bool
 
 
 def get_json(url):
@@ -51,22 +59,23 @@ def fetch_stats():
 
     projects = []
     for repo in public.values():
-        if repo["fork"] is False:
-            if not re.fullmatch(r"[A-Za-z0-9_.-]+", repo["name"]):
-                raise ValueError("GitHub returned an invalid repository name")
-            projects.append((repo["name"], count(repo["stargazers_count"]), count(repo["forks_count"])))
-    projects.sort(key=lambda row: (-row[1], row[0].casefold()))
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", repo["name"]) or type(repo["fork"]) is not bool:
+            raise ValueError("GitHub returned an invalid repository")
+        projects.append(Repository(repo["name"], count(repo["stargazers_count"]),
+                                   count(repo["forks_count"]), repo["fork"]))
+    projects.sort(key=lambda repo: (-repo.stars, repo.name.casefold()))
     return projects, count(account["followers"])
 
 
 def render_counters(projects, followers):
-    stars = sum(stars for _, stars, _ in projects)
-    forks = sum(forks for _, _, forks in projects)
-    alt = (f"{stars:,} stars and {forks:,} forks received across {len(projects):,} original public "
+    originals = [repo for repo in projects if not repo.is_fork]
+    stars = sum(repo.stars for repo in originals)
+    forks = sum(repo.forks for repo in originals)
+    alt = (f"{stars:,} stars and {forks:,} forks received across {len(originals):,} original public "
            f"repositories. {followers:,} GitHub followers.")
     metrics = [
         ("Stars received", stars, "#a9ff70", "m12 2 3 6.1 6.8 1-4.9 4.8 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-4.9-4.8 6.8-1Z"),
-        ("Original repos", len(projects), "#74ebe1", "M5 3h14v18H6a2 2 0 0 1 0-4h13M5 3v16M9 7h6"),
+        ("Original repos", len(originals), "#74ebe1", "M5 3h14v18H6a2 2 0 0 1 0-4h13M5 3v16M9 7h6"),
         ("Forks received", forks, "#ffc26e", "M7 7v2a5 5 0 0 0 5 5 5 5 0 0 0 5-5V7m-5 7v4M9 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm10 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm-5 15a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"),
         ("Followers", followers, "#a9ff70", "M15.5 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM4 21v-2a8 6 0 0 1 16 0v2"),
     ]
@@ -106,14 +115,11 @@ def draw_strip(metrics, alt, columns):
 
 
 def render_ranking(projects):
-    rows = ["| Rank | Original public repository | Stars | Forks |", "| ---: | --- | ---: | ---: |"]
-    previous = None
-    for position, (name, stars, forks) in enumerate(projects[:6], 1):
-        if stars != previous:
-            rank = position
-        previous = stars
-        rows.append(f"| {rank} | <a href=\"{PROFILE}/{name}\">{name}</a> | {stars:,} | {forks:,} |")
-    return "\n".join([*rows, "", f"[All original repositories by stars]({RANKING})"])
+    rows = ["| Public repository | Stars |", "| --- | ---: |"]
+    for repo in projects:
+        label = " <sub>fork</sub>" if repo.is_fork else ""
+        rows.append(f'| <a href="{PROFILE}/{repo.name}">{repo.name}</a>{label} | {repo.stars:,} |')
+    return "\n".join(rows)
 
 
 def replace_block(readme, name, content):
