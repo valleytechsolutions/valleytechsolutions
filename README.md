@@ -84,7 +84,12 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 ## `> ./quartermaster --boot`
 
 <p align="center">
-  <a href="https://github.com/valleytechsolutions/Quartermaster"><img src="https://raw.githubusercontent.com/valleytechsolutions/Quartermaster/main/docs/screens/boot.gif" width="640" alt="Quartermaster boot animation. A black-and-gold ship lowers its three sails."/></a>
+  <a href="https://github.com/valleytechsolutions/Quartermaster">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/quartermaster-boot-banner.gif"/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/quartermaster-boot-banner-still.png" width="100%" alt="Open the Quartermaster repository. The boot animation shows a black-and-gold ship lowering its three sails."/>
+    </picture>
+  </a>
 </p>
 
 <p align="center">
