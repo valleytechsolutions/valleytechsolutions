@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-11-29T20:29:14.669713+00:00",
+  "checked": "2026-11-30T08:18:46.479162+00:00",
   "entries": [
+    {
+      "id": "ZI4XCUXZn68",
+      "title": "Argon Pod for Raspberry Pi Zero 2 W #raspberrypi #argon",
+      "published": "2026-11-30T05:00:39+00:00"
+    },
+    {
+      "id": "D7MBV49H9bE",
+      "title": "Seeed Studio L2 Pro Squach Edition #seeed #lora #meshtastic",
+      "published": "2026-11-29T23:00:00+00:00"
+    },
     {
       "id": "l84i1WsBhDM",
       "title": "Seeed Studio L2 Pro Launcher Firmware by Bmorcelli #esp32 #seeed",
@@ -16,16 +26,6 @@
       "id": "t-HN5zQA2oU",
       "title": "Awok Dualband GNSS USB Dongle #wardriving #gps",
       "published": "2026-11-29T14:00:02+00:00"
-    },
-    {
-      "id": "twWzzedLCR8",
-      "title": "Pico Lipo #pimoroni #pico #lipo",
-      "published": "2026-11-29T11:00:00+00:00"
-    },
-    {
-      "id": "SOyO1iToSRo",
-      "title": "Luckfox Pico 86 #waveshare #luckfox",
-      "published": "2026-11-29T05:00:36+00:00"
     }
   ]
 }
