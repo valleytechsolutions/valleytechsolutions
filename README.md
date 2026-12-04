@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="446 stars and 50 forks received across 24 original public repositories. 224 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="452 stars and 50 forks received across 24 original public repositories. 228 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -114,9 +114,9 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 56 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 45 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 42 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 39 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 37 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 38 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 33 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
@@ -125,10 +125,10 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 12 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 6 |
+| <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
 | <a href="https://github.com/valleytechsolutions/HackerPhone">HackerPhone</a> | 4 |
-| <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 4 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 4 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 3 |
 | <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 3 |
 | <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 2 |
@@ -139,13 +139,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/Ragnar-PhotoPainter">Ragnar-PhotoPainter</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/Ragnar-PhotoPainter">Ragnar-PhotoPainter</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 0 |
@@ -158,13 +158,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**13 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**9 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**16 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/111">7h30th3r0n3/Raspyjack#111</a> · Add Evil-LORA-Tunnel and restore keyboard input after payloads</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/121">7h30th3r0n3/Raspyjack#121</a> · Update the Quartermaster recon payload to 1.4.19</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/411">hak5/wifipineapplepager-payloads#411</a> · Add Quartermaster: Wi-Fi, Bluetooth and LoRa mesh wardriver</li>
 <li><a href="https://github.com/skizzophrenic/SquachWatch-CYD/pull/170">skizzophrenic/SquachWatch-CYD#170</a> · Add Seeed Studio Wio Tracker L2 Pro support</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
@@ -206,11 +206,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=u3NJJybeqUU">Wardriving For Credit Card Skimmers #wardriving #fraud</a> <sub>2026-12-03</sub></li>
-<li><a href="https://www.youtube.com/watch?v=W5OTif-fhPU">Custom Lockpick from @bugskincrafts #locksport</a> <sub>2026-12-02</sub></li>
-<li><a href="https://www.youtube.com/watch?v=p9_90EQhwWw">Cerberus Development Board Updates</a> <sub>2026-12-02</sub></li>
-<li><a href="https://www.youtube.com/watch?v=icuNPmp2QTY">Ragnar Kali Linux Toolkit Companion App</a> <sub>2026-12-02</sub></li>
-<li><a href="https://www.youtube.com/watch?v=I3JM2JJc2VI">QUARTERMASTER 6GHZ BISCUIT NODE</a> <sub>2026-12-02</sub></li>
+<li><a href="https://www.youtube.com/watch?v=-JGdd6Op318">Stickers From Skűłd ❤️</a> <sub>2026-12-04</sub></li>
+<li><a href="https://www.youtube.com/watch?v=k123i8MFsAk">Cardputer Zero Quartermaster Update #m5stack #wardriving</a> <sub>2026-12-03</sub></li>
+<li><a href="https://www.youtube.com/watch?v=YMaQDLD7gdA">1 Year With The 500+ #raspberrypi</a> <sub>2026-12-03</sub></li>
+<li><a href="https://www.youtube.com/watch?v=OlqmpnQgyKM">ZeroTube on Cardputer Zero #m5stack #raspberrypi</a> <sub>2026-12-03</sub></li>
+<li><a href="https://www.youtube.com/watch?v=enfIdcUGzus">Poom Updates #esp32 #poom</a> <sub>2026-12-03</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
