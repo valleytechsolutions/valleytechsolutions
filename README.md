@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="457 stars and 50 forks received across 24 original public repositories. 231 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="459 stars and 50 forks received across 24 original public repositories. 233 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -124,7 +124,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 12 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 7 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 6 |
 | <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
@@ -132,12 +132,12 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 3 |
 | <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 3 |
 | <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 2 |
 | <a href="https://github.com/valleytechsolutions/Launcher">Launcher</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-PocketCHIP">Quartermaster-PocketCHIP</a> | 2 |
 | <a href="https://github.com/valleytechsolutions/Raspyjack">Raspyjack</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/ARGONs-Quartermaster">ARGONs-Quartermaster</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
-| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/Ragnar-PhotoPainter">Ragnar-PhotoPainter</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 1 |
@@ -158,7 +158,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**16 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**17 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
@@ -206,11 +206,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=77IhDM7jkd4">M5stack Chain Captain #esp32 #m5stack</a> <sub>2026-12-05</sub></li>
+<li><a href="https://www.youtube.com/watch?v=9TS42hhWeDY">M5stack AtomS3 #esp32 #m5stack</a> <sub>2026-12-05</sub></li>
+<li><a href="https://www.youtube.com/watch?v=c7MbdC3J7Cs">KalCard Business Card Wardriver</a> <sub>2026-12-05</sub></li>
+<li><a href="https://www.youtube.com/watch?v=t_rXe2bZcxI">Hellzgate C5 Cluster Esp32-C5 Devboard #esp32</a> <sub>2026-12-05</sub></li>
 <li><a href="https://www.youtube.com/watch?v=sD3WAJ8_1ms">Waveshare 2.06 AMOLED Watch #esp32 #waveshare</a> <sub>2026-12-05</sub></li>
-<li><a href="https://www.youtube.com/watch?v=K4_WR-L2_U8">AWOK DYNAMICS MINI GPS ANTENNAS COMING SOON #AWOKDYNAMICS #WARDRIVING #GPS #ANTENNA</a> <sub>2026-12-04</sub></li>
-<li><a href="https://www.youtube.com/watch?v=YYJQUZARMeE">The Best GPS For Wardriving awokdynamics.com #wardriving #gps</a> <sub>2026-12-04</sub></li>
-<li><a href="https://www.youtube.com/watch?v=lzGIi178RbA">Everything You Need to Know About the M5Stack Tough C5</a> <sub>2026-12-04</sub></li>
-<li><a href="https://www.youtube.com/watch?v=DFyjCJV6omc">Waveshare 3.5in ESP32-C5 Display #esp32 #waveshare</a> <sub>2026-12-04</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

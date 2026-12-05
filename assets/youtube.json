@@ -1,31 +1,31 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-05T07:43:40.744620+00:00",
+  "checked": "2026-12-05T20:28:24.008852+00:00",
   "entries": [
+    {
+      "id": "77IhDM7jkd4",
+      "title": "M5stack Chain Captain #esp32 #m5stack",
+      "published": "2026-12-05T20:00:06+00:00"
+    },
+    {
+      "id": "9TS42hhWeDY",
+      "title": "M5stack AtomS3 #esp32 #m5stack",
+      "published": "2026-12-05T17:00:05+00:00"
+    },
+    {
+      "id": "c7MbdC3J7Cs",
+      "title": "KalCard Business Card Wardriver",
+      "published": "2026-12-05T16:00:25+00:00"
+    },
+    {
+      "id": "t_rXe2bZcxI",
+      "title": "Hellzgate C5 Cluster Esp32-C5 Devboard #esp32",
+      "published": "2026-12-05T11:00:33+00:00"
+    },
     {
       "id": "sD3WAJ8_1ms",
       "title": "Waveshare 2.06 AMOLED Watch #esp32 #waveshare",
       "published": "2026-12-05T06:21:58+00:00"
-    },
-    {
-      "id": "K4_WR-L2_U8",
-      "title": "AWOK DYNAMICS MINI GPS ANTENNAS COMING SOON #AWOKDYNAMICS #WARDRIVING #GPS #ANTENNA",
-      "published": "2026-12-04T23:00:09+00:00"
-    },
-    {
-      "id": "YYJQUZARMeE",
-      "title": "The Best GPS For Wardriving awokdynamics.com #wardriving #gps",
-      "published": "2026-12-04T20:00:29+00:00"
-    },
-    {
-      "id": "lzGIi178RbA",
-      "title": "Everything You Need to Know About the M5Stack Tough C5",
-      "published": "2026-12-04T18:00:48+00:00"
-    },
-    {
-      "id": "DFyjCJV6omc",
-      "title": "Waveshare 3.5in ESP32-C5 Display #esp32 #waveshare",
-      "published": "2026-12-04T17:32:07+00:00"
     }
   ]
 }
