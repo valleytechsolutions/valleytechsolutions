@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-04T20:48:45.193054+00:00",
+  "checked": "2026-12-05T07:43:40.744620+00:00",
   "entries": [
+    {
+      "id": "sD3WAJ8_1ms",
+      "title": "Waveshare 2.06 AMOLED Watch #esp32 #waveshare",
+      "published": "2026-12-05T06:21:58+00:00"
+    },
+    {
+      "id": "K4_WR-L2_U8",
+      "title": "AWOK DYNAMICS MINI GPS ANTENNAS COMING SOON #AWOKDYNAMICS #WARDRIVING #GPS #ANTENNA",
+      "published": "2026-12-04T23:00:09+00:00"
+    },
     {
       "id": "YYJQUZARMeE",
       "title": "The Best GPS For Wardriving awokdynamics.com #wardriving #gps",
@@ -16,16 +26,6 @@
       "id": "DFyjCJV6omc",
       "title": "Waveshare 3.5in ESP32-C5 Display #esp32 #waveshare",
       "published": "2026-12-04T17:32:07+00:00"
-    },
-    {
-      "id": "16j_APOqUvI",
-      "title": "Waveshare New ESP32-S31 Dev Boards",
-      "published": "2026-12-04T16:00:08+00:00"
-    },
-    {
-      "id": "IMIkBfpcwd4",
-      "title": "Waveshare 2.06 AMOLED Watch #esp32 #waveshare",
-      "published": "2026-12-04T11:00:32+00:00"
     }
   ]
 }

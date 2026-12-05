@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="456 stars and 50 forks received across 24 original public repositories. 230 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="457 stars and 50 forks received across 24 original public repositories. 231 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -115,8 +115,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 45 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 44 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 39 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 38 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 33 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
@@ -206,11 +206,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=sD3WAJ8_1ms">Waveshare 2.06 AMOLED Watch #esp32 #waveshare</a> <sub>2026-12-05</sub></li>
+<li><a href="https://www.youtube.com/watch?v=K4_WR-L2_U8">AWOK DYNAMICS MINI GPS ANTENNAS COMING SOON #AWOKDYNAMICS #WARDRIVING #GPS #ANTENNA</a> <sub>2026-12-04</sub></li>
 <li><a href="https://www.youtube.com/watch?v=YYJQUZARMeE">The Best GPS For Wardriving awokdynamics.com #wardriving #gps</a> <sub>2026-12-04</sub></li>
 <li><a href="https://www.youtube.com/watch?v=lzGIi178RbA">Everything You Need to Know About the M5Stack Tough C5</a> <sub>2026-12-04</sub></li>
 <li><a href="https://www.youtube.com/watch?v=DFyjCJV6omc">Waveshare 3.5in ESP32-C5 Display #esp32 #waveshare</a> <sub>2026-12-04</sub></li>
-<li><a href="https://www.youtube.com/watch?v=16j_APOqUvI">Waveshare New ESP32-S31 Dev Boards</a> <sub>2026-12-04</sub></li>
-<li><a href="https://www.youtube.com/watch?v=IMIkBfpcwd4">Waveshare 2.06 AMOLED Watch #esp32 #waveshare</a> <sub>2026-12-04</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
