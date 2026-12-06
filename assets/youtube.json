@@ -1,7 +1,22 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-06T07:28:48.962446+00:00",
+  "checked": "2026-12-06T20:29:14.121161+00:00",
   "entries": [
+    {
+      "id": "WnUYUkXUTf8",
+      "title": "Bugskincrafts Custom Lockpicks",
+      "published": "2026-12-06T16:00:13+00:00"
+    },
+    {
+      "id": "-T2B32PaU-c",
+      "title": "Quartermaster Wardruve Updates #wardriving",
+      "published": "2026-12-06T14:00:16+00:00"
+    },
+    {
+      "id": "cc1UGWZOI7M",
+      "title": "The Last GPS Dongle You Will Ever Need #wardriving #gps",
+      "published": "2026-12-06T10:00:21+00:00"
+    },
     {
       "id": "YAufLBAOlgM",
       "title": "ADSB Tracking #quartermaster #wardriving",
@@ -11,21 +26,6 @@
       "id": "77IhDM7jkd4",
       "title": "M5stack Chain Captain #esp32 #m5stack",
       "published": "2026-12-05T20:00:06+00:00"
-    },
-    {
-      "id": "9TS42hhWeDY",
-      "title": "M5stack AtomS3 #esp32 #m5stack",
-      "published": "2026-12-05T17:00:05+00:00"
-    },
-    {
-      "id": "c7MbdC3J7Cs",
-      "title": "KalCard Business Card Wardriver",
-      "published": "2026-12-05T16:00:25+00:00"
-    },
-    {
-      "id": "t_rXe2bZcxI",
-      "title": "Hellzgate C5 Cluster Esp32-C5 Devboard #esp32",
-      "published": "2026-12-05T11:00:33+00:00"
     }
   ]
 }
