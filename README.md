@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="464 stars and 52 forks received across 24 original public repositories. 235 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="467 stars and 52 forks received across 24 original public repositories. 236 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -117,13 +117,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 45 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 40 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
+| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
-| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 33 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 24 |
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 14 |
-| <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 12 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 9 |
+| <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 13 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 10 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 7 |
 | <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
@@ -158,16 +158,16 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**17 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**18 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**7 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/121">7h30th3r0n3/Raspyjack#121</a> · Update the Quartermaster recon payload to 1.4.19</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/121">7h30th3r0n3/Raspyjack#121</a> · Update Quartermaster hardware and UI to the RaspyJack 1.4.23 edition</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/411">hak5/wifipineapplepager-payloads#411</a> · Add Quartermaster: Wi-Fi, Bluetooth and LoRa mesh wardriver</li>
-<li><a href="https://github.com/skizzophrenic/SquachWatch-CYD/pull/170">skizzophrenic/SquachWatch-CYD#170</a> · Add Seeed Studio Wio Tracker L2 Pro support</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
+<li><a href="https://github.com/BruceDevices/firmware/pull/3057">BruceDevices/firmware#3057</a> · Add Heltec WiFi LoRa 32 V4-R8 Expansion Kit V2 support</li>
 </ul>
 
 </details>
@@ -206,11 +206,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=piuIcMrbn8M">Awok Dual ESP V3 Full Halehound RF Upgrade Coming Soon</a> <sub>2026-12-07</sub></li>
+<li><a href="https://www.youtube.com/watch?v=x9qcueYFGQ0">Quartermaster Fox Hunt #m5stack #quartermaster</a> <sub>2026-12-07</sub></li>
+<li><a href="https://www.youtube.com/watch?v=MgaF3DpICcI">HellzGate C5</a> <sub>2026-12-06</sub></li>
+<li><a href="https://www.youtube.com/watch?v=dpzTrlH2sug">S31 Mosiaco has Landed</a> <sub>2026-12-06</sub></li>
 <li><a href="https://www.youtube.com/watch?v=WnUYUkXUTf8">Bugskincrafts Custom Lockpicks</a> <sub>2026-12-06</sub></li>
-<li><a href="https://www.youtube.com/watch?v=-T2B32PaU-c">Quartermaster Wardruve Updates #wardriving</a> <sub>2026-12-06</sub></li>
-<li><a href="https://www.youtube.com/watch?v=cc1UGWZOI7M">The Last GPS Dongle You Will Ever Need #wardriving #gps</a> <sub>2026-12-06</sub></li>
-<li><a href="https://www.youtube.com/watch?v=YAufLBAOlgM">ADSB Tracking #quartermaster #wardriving</a> <sub>2026-12-06</sub></li>
-<li><a href="https://www.youtube.com/watch?v=77IhDM7jkd4">M5stack Chain Captain #esp32 #m5stack</a> <sub>2026-12-05</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
