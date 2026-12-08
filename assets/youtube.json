@@ -1,31 +1,31 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-08T01:57:59.402021+00:00",
+  "checked": "2026-12-08T18:21:22.136968+00:00",
   "entries": [
+    {
+      "id": "kO3jtYbOT1A",
+      "title": "1w Lora Wizard #cyd #esp32",
+      "published": "2026-12-08T17:00:15+00:00"
+    },
+    {
+      "id": "klLZ4hUuQXc",
+      "title": "AWOK DYNAMICS Dual V3 Halehound Daughterboard Upgrade",
+      "published": "2026-12-08T16:00:17+00:00"
+    },
+    {
+      "id": "Ehv6oaTwSBM",
+      "title": "Grimdark.US Crypt V2 Wardriving Cluster #esp32 #Wardriving",
+      "published": "2026-12-08T11:00:24+00:00"
+    },
+    {
+      "id": "RyWH2ucNYSI",
+      "title": "Reaper 26 Turning Tools are The Best",
+      "published": "2026-12-08T05:00:25+00:00"
+    },
     {
       "id": "3WVKrugUqFE",
       "title": "HELLZGATE C5 WARDRIVER #ESP32 #SEEED #WARDRIVING",
       "published": "2026-12-07T17:54:58+00:00"
-    },
-    {
-      "id": "lzGIi178RbA",
-      "title": "Everything You Need to Know About the M5Stack Tough C5",
-      "published": "2026-12-07T16:00:24+00:00"
-    },
-    {
-      "id": "C5YhP4NfdtA",
-      "title": "Esp32-P4 Knob By Waveshare #esp32",
-      "published": "2026-12-07T14:00:21+00:00"
-    },
-    {
-      "id": "piuIcMrbn8M",
-      "title": "Awok Dual ESP V3 Full Halehound RF Upgrade Coming Soon",
-      "published": "2026-12-07T08:00:20+00:00"
-    },
-    {
-      "id": "x9qcueYFGQ0",
-      "title": "Quartermaster Fox Hunt #m5stack #quartermaster",
-      "published": "2026-12-07T03:54:26+00:00"
     }
   ]
 }
