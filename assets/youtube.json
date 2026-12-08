@@ -1,7 +1,22 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-07T08:05:28.333114+00:00",
+  "checked": "2026-12-08T01:57:59.402021+00:00",
   "entries": [
+    {
+      "id": "3WVKrugUqFE",
+      "title": "HELLZGATE C5 WARDRIVER #ESP32 #SEEED #WARDRIVING",
+      "published": "2026-12-07T17:54:58+00:00"
+    },
+    {
+      "id": "lzGIi178RbA",
+      "title": "Everything You Need to Know About the M5Stack Tough C5",
+      "published": "2026-12-07T16:00:24+00:00"
+    },
+    {
+      "id": "C5YhP4NfdtA",
+      "title": "Esp32-P4 Knob By Waveshare #esp32",
+      "published": "2026-12-07T14:00:21+00:00"
+    },
     {
       "id": "piuIcMrbn8M",
       "title": "Awok Dual ESP V3 Full Halehound RF Upgrade Coming Soon",
@@ -11,21 +26,6 @@
       "id": "x9qcueYFGQ0",
       "title": "Quartermaster Fox Hunt #m5stack #quartermaster",
       "published": "2026-12-07T03:54:26+00:00"
-    },
-    {
-      "id": "MgaF3DpICcI",
-      "title": "HellzGate C5",
-      "published": "2026-12-06T21:04:07+00:00"
-    },
-    {
-      "id": "dpzTrlH2sug",
-      "title": "S31 Mosiaco has Landed",
-      "published": "2026-12-06T20:21:16+00:00"
-    },
-    {
-      "id": "WnUYUkXUTf8",
-      "title": "Bugskincrafts Custom Lockpicks",
-      "published": "2026-12-06T16:00:13+00:00"
     }
   ]
 }
