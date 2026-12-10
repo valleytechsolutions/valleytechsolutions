@@ -1,7 +1,22 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-09T11:17:36.009013+00:00",
+  "checked": "2026-12-10T02:58:58.938452+00:00",
   "entries": [
+    {
+      "id": "BIcNP4XagDA",
+      "title": "Marauder for Cardputer Zero Coming Soon #m5stack #marauder",
+      "published": "2026-12-09T21:40:41+00:00"
+    },
+    {
+      "id": "f1bjaqwN_dg",
+      "title": "Quartermaster Updates #m5stack #raspyjack #wardriving",
+      "published": "2026-12-09T17:00:17+00:00"
+    },
+    {
+      "id": "KaT_olqKkC4",
+      "title": "Seeed Studio L2 Pro Review: Meshtastic, MeshCore & More on One Device",
+      "published": "2026-12-09T16:00:32+00:00"
+    },
     {
       "id": "5iKvMvkMAU8",
       "title": "Hackerphone Updates #circuitmess #esp32",
@@ -11,21 +26,6 @@
       "id": "T-m7HYaBATo",
       "title": "@LockpickingDev D*ck Pick Lockpick available at Covertinstruments.com",
       "published": "2026-12-09T03:58:27+00:00"
-    },
-    {
-      "id": "Z567BeEWgz0",
-      "title": "NEW BISCUIT WARDRIVING FEATURE #ESP32 #BISCUITSHOP #WARDRIVING",
-      "published": "2026-12-08T22:53:41+00:00"
-    },
-    {
-      "id": "tYbiLwc6KAQ",
-      "title": "Early Christmas Gift Came In",
-      "published": "2026-12-08T21:10:12+00:00"
-    },
-    {
-      "id": "AvMxSvFabpk",
-      "title": "Quartermaster Pi Wardriver #raspberrypi",
-      "published": "2026-12-08T19:54:44+00:00"
     }
   ]
 }
