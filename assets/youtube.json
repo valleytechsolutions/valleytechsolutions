@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-10T22:38:41.053734+00:00",
+  "checked": "2026-12-11T15:02:18.486591+00:00",
   "entries": [
+    {
+      "id": "jqQc8sicCaw",
+      "title": "Hak5 Pager Development Coming Together",
+      "published": "2026-12-11T11:00:22+00:00"
+    },
+    {
+      "id": "acR8OWj8x6I",
+      "title": "Openterface Keymod",
+      "published": "2026-12-11T05:00:19+00:00"
+    },
     {
       "id": "UTSY0kMnhAQ",
       "title": "NEW CARDPUTER GPIO BOARD #m5stack",
@@ -16,16 +26,6 @@
       "id": "sxE2NT4j9QY",
       "title": "M5stack Chain Captain #esp32 #m5stack",
       "published": "2026-12-10T17:35:26+00:00"
-    },
-    {
-      "id": "SzK7siP8xy0",
-      "title": "ThinkNode M6 Solar LORA Repeater",
-      "published": "2026-12-10T16:00:11+00:00"
-    },
-    {
-      "id": "aAcMTfPl97Y",
-      "title": "WAVESHARE C5 SGT WARHOG #WAVESHARE #ESP32 #wardriving",
-      "published": "2026-12-10T11:00:07+00:00"
     }
   ]
 }
