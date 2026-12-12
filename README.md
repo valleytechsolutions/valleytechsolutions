@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="495 stars and 57 forks received across 25 original public repositories. 256 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="502 stars and 57 forks received across 25 original public repositories. 260 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -111,17 +111,17 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 57 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 56 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 53 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 49 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 50 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 43 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 24 |
-| <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 15 |
+| <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 17 |
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
@@ -207,11 +207,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=jqQc8sicCaw">Hak5 Pager Development Coming Together</a> <sub>2026-12-11</sub></li>
-<li><a href="https://www.youtube.com/watch?v=acR8OWj8x6I">Openterface Keymod</a> <sub>2026-12-11</sub></li>
-<li><a href="https://www.youtube.com/watch?v=UTSY0kMnhAQ">NEW CARDPUTER GPIO BOARD #m5stack</a> <sub>2026-12-10</sub></li>
-<li><a href="https://www.youtube.com/watch?v=YlcNk5EPJ4Q">NEW CARDPUTER MONSTER RF BY LAB5 COMING SOON #M5STACK #LAB5</a> <sub>2026-12-10</sub></li>
-<li><a href="https://www.youtube.com/watch?v=sxE2NT4j9QY">M5stack Chain Captain #esp32 #m5stack</a> <sub>2026-12-10</sub></li>
+<li><a href="https://www.youtube.com/watch?v=ooMPHw6EjAg">Proxmark 5 Indiegogo Model Came In #rfid #proxmark</a> <sub>2026-12-12</sub></li>
+<li><a href="https://www.youtube.com/watch?v=N-cVdGsOxFI">Crypt V2 By Grimdark.us #esp32 #seeed #biscuitshop</a> <sub>2026-12-12</sub></li>
+<li><a href="https://www.youtube.com/watch?v=lr22AdSEYlk">Cardputer Breadboard Backpack GPIO Board #m5stack #esp32</a> <sub>2026-12-11</sub></li>
+<li><a href="https://www.youtube.com/watch?v=uuQF53jZQHQ">Todays Quartermaster Results with Deep Scan</a> <sub>2026-12-11</sub></li>
+<li><a href="https://www.youtube.com/watch?v=fGPvN6MH-ss">Microcenter Started Carrying Cheap Yellow Displays</a> <sub>2026-12-11</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
