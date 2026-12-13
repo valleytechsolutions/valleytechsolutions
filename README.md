@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="502 stars and 57 forks received across 25 original public repositories. 260 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="504 stars and 58 forks received across 26 original public repositories. 261 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -126,12 +126,12 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 7 |
+| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 6 |
 | <a href="https://github.com/valleytechsolutions/HackerPhone">HackerPhone</a> | 5 |
-| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
+| <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 4 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 3 |
-| <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 3 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 3 |
 | <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/Launcher">Launcher</a> <sub>fork</sub> | 2 |
@@ -143,6 +143,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/quartermaster-lite">quartermaster-lite</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
@@ -159,16 +160,16 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**19 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**8 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**19 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**10 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update the Quartermaster recon payload to 1.5.2</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/126">7h30th3r0n3/Raspyjack#126</a> · Keep the Waveshare display and joystick active when launching Quartermaster</li>
+<li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
 <li><a href="https://github.com/bmorcelli/Launcher/pull/503">bmorcelli/Launcher#503</a> · Add Waveshare ESP32-S31-Touch-LCD-4.3C support</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/404">hak5/wifipineapplepager-payloads#404</a> · Add LORA-Pager-Pipe receive-only LoRa recorder</li>
-<li><a href="https://github.com/hak5/wifipineapplepager-themes/pull/148">hak5/wifipineapplepager-themes#148</a> · Add BWM-Wardriver 2.4.2 for WiFi Pineapple Pager</li>
 </ul>
 
 </details>
@@ -207,11 +208,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=twchemCsZsQ">Intern 2 Agent Server</a> <sub>2026-12-12</sub></li>
+<li><a href="https://www.youtube.com/watch?v=uV9dRSjaFY4">Quartermaster UPDATES #M5STACK</a> <sub>2026-12-12</sub></li>
+<li><a href="https://www.youtube.com/watch?v=G3nH7JYlXEs">Waveshare 2.06 Esp32-s3 Watch #waveshare #esp32</a> <sub>2026-12-12</sub></li>
+<li><a href="https://www.youtube.com/watch?v=VgY9H-OOS4Q">1w LORA Giveaway</a> <sub>2026-12-12</sub></li>
 <li><a href="https://www.youtube.com/watch?v=ooMPHw6EjAg">Proxmark 5 Indiegogo Model Came In #rfid #proxmark</a> <sub>2026-12-12</sub></li>
-<li><a href="https://www.youtube.com/watch?v=N-cVdGsOxFI">Crypt V2 By Grimdark.us #esp32 #seeed #biscuitshop</a> <sub>2026-12-12</sub></li>
-<li><a href="https://www.youtube.com/watch?v=lr22AdSEYlk">Cardputer Breadboard Backpack GPIO Board #m5stack #esp32</a> <sub>2026-12-11</sub></li>
-<li><a href="https://www.youtube.com/watch?v=uuQF53jZQHQ">Todays Quartermaster Results with Deep Scan</a> <sub>2026-12-11</sub></li>
-<li><a href="https://www.youtube.com/watch?v=fGPvN6MH-ss">Microcenter Started Carrying Cheap Yellow Displays</a> <sub>2026-12-11</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
