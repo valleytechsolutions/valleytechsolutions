@@ -1,7 +1,22 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-13T04:23:35.231021+00:00",
+  "checked": "2026-12-13T21:30:38.728477+00:00",
   "entries": [
+    {
+      "id": "TNkXy3k7X8Q",
+      "title": "Marauder Mini V3 by Justcallmekoko #esp32",
+      "published": "2026-12-13T18:11:30+00:00"
+    },
+    {
+      "id": "tM4qi293PnI",
+      "title": "Biscuit Firmware's Explored Feature #esp32 #wardriving",
+      "published": "2026-12-13T15:32:36+00:00"
+    },
+    {
+      "id": "0fwhQym9VSI",
+      "title": "Marauder V8 WDGWars Field Vita Link",
+      "published": "2026-12-13T06:13:16+00:00"
+    },
     {
       "id": "twchemCsZsQ",
       "title": "Intern 2 Agent Server",
@@ -11,21 +26,6 @@
       "id": "uV9dRSjaFY4",
       "title": "Quartermaster UPDATES #M5STACK",
       "published": "2026-12-12T19:55:15+00:00"
-    },
-    {
-      "id": "G3nH7JYlXEs",
-      "title": "Waveshare 2.06 Esp32-s3 Watch #waveshare #esp32",
-      "published": "2026-12-12T13:00:33+00:00"
-    },
-    {
-      "id": "VgY9H-OOS4Q",
-      "title": "1w LORA Giveaway",
-      "published": "2026-12-12T11:38:43+00:00"
-    },
-    {
-      "id": "ooMPHw6EjAg",
-      "title": "Proxmark 5 Indiegogo Model Came In #rfid #proxmark",
-      "published": "2026-12-12T07:20:58+00:00"
     }
   ]
 }
