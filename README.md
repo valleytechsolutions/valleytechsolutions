@@ -29,6 +29,7 @@
   <a href="#user-content-bwm-guide">BWM Guide</a> ·
   <a href="#user-content-dragon-detector">Dragon Detector</a> ·
   <a href="#user-content-quartermaster">Quartermaster</a> ·
+  <a href="#user-content-wardriving">Wardriving stats</a> ·
   <a href="#user-content-repositories">All repositories</a> ·
   <a href="#user-content-contributions">Contributions</a> ·
   <a href="#user-content-toolchain">Toolchain</a> ·
@@ -97,6 +98,22 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
   <strong><a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a></strong> ·
   <a href="https://github.com/valleytechsolutions/Quartermaster/releases">Releases</a> ·
   <a href="https://github.com/valleytechsolutions/Quartermaster/wiki">Wiki</a>
+</p>
+
+<a name="wardriving"></a>
+
+## `> ./wardriving --stats`
+
+<p align="center">
+  <a href="https://wdgwars.pl/">
+    <img src="https://wdgwars.pl/card/120-ADR244HN.svg" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://wigle.net/">
+    <img src="https://wigle.net/bi/xAlGbUBy3Vhx6N+F7uChmg.png" width="200" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+  </a>
 </p>
 
 <a name="arsenal"></a>
