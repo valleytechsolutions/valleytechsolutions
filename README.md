@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="508 stars and 58 forks received across 26 original public repositories. 265 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="512 stars and 58 forks received across 27 original public repositories. 265 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -132,13 +132,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 58 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 59 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 56 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 50 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 45 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
-| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 34 |
+| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 24 |
@@ -154,15 +154,16 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 4 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 3 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 3 |
+| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 2 |
 | <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/Launcher">Launcher</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-PocketCHIP">Quartermaster-PocketCHIP</a> | 2 |
 | <a href="https://github.com/valleytechsolutions/Ragnar-PhotoPainter">Ragnar-PhotoPainter</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/Raspyjack">Raspyjack</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/ARGONs-Quartermaster">ARGONs-Quartermaster</a> | 1 |
-| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/PM0">PM0</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/quartermaster-lite">quartermaster-lite</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
@@ -181,14 +182,14 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**20 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**21 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
 
 <ul>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update Quartermaster to 1.5.4 with optional boards and Waveshare rotation</li>
 <li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update Quartermaster to 1.5.3 and keep Waveshare controls active</li>
 <li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/404">hak5/wifipineapplepager-payloads#404</a> · Add LORA-Pager-Pipe receive-only LoRa recorder</li>
 </ul>
