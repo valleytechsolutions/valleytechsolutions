@@ -104,17 +104,21 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 ## `> ./wardriving --stats`
 
+<!-- WARDRIVING:START -->
+
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://wdgwars.pl/card/120-ADR244HN.svg" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=403711c816e0ec57" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://wigle.net/bi/xAlGbUBy3Vhx6N+F7uChmg.png" width="200" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=c937afe81d752eb0" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
+
+<!-- WARDRIVING:END -->
 
 <a name="arsenal"></a>
 

@@ -16,6 +16,12 @@ Run `python3 -m unittest discover -s tests` before changing the updater. The wor
 
 `scripts/update_stats.py` reads the public GitHub profile and every page of its owned repositories. The strip counts followers, original public repositories, and the stars and forks those repositories have received. The directory includes every owned public repository, labels forks, and sorts by descending stars with alphabetical ties. An incomplete API response preserves the previous stats. Each updater can publish its latest data when the other service is down.
 
+## Wardriving stats
+
+The same six-hour workflow checks the public WDGWars and WiGLE cards separately. Run `python3 -m scripts.update_wardriving` from the repository root to refresh them locally. The script checks the WDGWars account and SVG structure, and verifies the WiGLE PNG dimensions and integrity. Keep the literal plus sign in the WiGLE image URL.
+
+The README links to copies in `assets/wdgwars.svg` and `assets/wigle.png`. Each URL includes a hash of that image so a changed score gets a fresh URL. The WiGLE badge displays at twice its original width. If a download fails or a card is invalid, the workflow keeps its previous copy, publishes any other successful updates and reports the failure in Actions.
+
 ## Contributions
 
 The Contributions block uses GitHub's public pull request search for work authored by this account in other owners' repositories. The counters open those searches directly. The expandable list shows the most recently updated open pull request from up to four distinct repositories. Run `python3 -m scripts.update_contributions` from the repository root to refresh it. An unavailable or incomplete search preserves the last published block. The featured merged contributions are selected in the README.

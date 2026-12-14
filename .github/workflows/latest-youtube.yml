@@ -11,6 +11,8 @@ on:
       - tests/test_youtube.py
       - scripts/update_stats.py
       - tests/test_stats.py
+      - scripts/update_wardriving.py
+      - tests/test_wardriving.py
       - scripts/update_contributions.py
       - tests/test_contributions.py
   workflow_dispatch:
@@ -36,6 +38,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_stats.py
+      - name: Refresh WDGWars and WiGLE scorecards
+        id: wardriving
+        continue-on-error: true
+        run: python3 -m scripts.update_wardriving
       - name: Refresh public upstream pull requests
         id: contributions
         continue-on-error: true
@@ -51,11 +57,14 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md assets/youtube.json assets/github-stats.svg assets/github-stats-mobile.svg
+          git add assets/wdgwars.svg assets/wigle.png
           if ! git diff --cached --quiet; then
             git commit -m 'chore: refresh profile data'
             git pull --rebase origin main
             git push origin HEAD:main
           fi
       - name: Report refresh failures
-        if: steps.stats.outcome == 'failure' || steps.contributions.outcome == 'failure' || steps.youtube.outcome == 'failure'
+        if: >-
+          steps.stats.outcome == 'failure' || steps.wardriving.outcome == 'failure' ||
+          steps.contributions.outcome == 'failure' || steps.youtube.outcome == 'failure'
         run: exit 1
