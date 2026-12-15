@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="502 stars and 58 forks received across 27 original public repositories. 266 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="504 stars and 59 forks received across 27 original public repositories. 270 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=9f8a6077d915f40f" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=259c5164a8c07ad6" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=369ea1aea53d6496" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=6a969a5faa9317d9" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -132,10 +132,10 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 61 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 62 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 55 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 51 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 49 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 50 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 44 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 38 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 34 |
@@ -182,13 +182,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**21 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**22 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 <details>
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update Quartermaster to 1.5.4 with optional boards and Waveshare rotation</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update Quartermaster to 1.5.5 with smoother alerts and clock recovery</li>
 <li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
 <li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 <li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/404">hak5/wifipineapplepager-payloads#404</a> · Add LORA-Pager-Pipe receive-only LoRa recorder</li>
@@ -230,11 +230,11 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=2yt-bC-DxgA">Unihiker K10 #esp32 #aivision #makerpropaganda</a> <sub>2026-12-14</sub></li>
-<li><a href="https://www.youtube.com/watch?v=XgtsjeqlYXc">Whats the better C5 CYD #esp32 #makerpropaganda</a> <sub>2026-12-14</sub></li>
-<li><a href="https://www.youtube.com/watch?v=aDIyddPcL-E">Proxmark App for Cardputer Zero #m5stack #proxmark</a> <sub>2026-12-14</sub></li>
-<li><a href="https://www.youtube.com/watch?v=H5y5qbtjPFU">M5stack P4X #esp32 #m5stack</a> <sub>2026-12-13</sub></li>
-<li><a href="https://www.youtube.com/watch?v=TNkXy3k7X8Q">Marauder Mini V3 by Justcallmekoko #esp32</a> <sub>2026-12-13</sub></li>
+<li><a href="https://www.youtube.com/watch?v=UftFYlkeBNQ">Seeed L1 Pro #seeed #meshcore</a> <sub>2026-12-15</sub></li>
+<li><a href="https://www.youtube.com/watch?v=LLgkC1ha53c">Netrider Hak5 Pager</a> <sub>2026-12-15</sub></li>
+<li><a href="https://www.youtube.com/watch?v=iJgZhPGtAks">GH0STOS Bluetooth Settings for Quartermaster</a> <sub>2026-12-15</sub></li>
+<li><a href="https://www.youtube.com/watch?v=dPnMFrzzThE">New Hak5 GPS Mod Pro #hak5 #wardriving</a> <sub>2026-12-14</sub></li>
+<li><a href="https://www.youtube.com/watch?v=wWMosw9Lci8">Waveshare ESP32 P4 Knob</a> <sub>2026-12-14</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
