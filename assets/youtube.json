@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-16T21:02:27.878633+00:00",
+  "checked": "2026-12-17T05:49:37.848752+00:00",
   "entries": [
+    {
+      "id": "ATIP4aX0SGQ",
+      "title": "PINGEQUA SCOUT FULLY OPTIMIZED",
+      "published": "2026-12-17T02:33:56+00:00"
+    },
     {
       "id": "EjJ87E976Eg",
       "title": "TestAlert CYD #esp32",
@@ -21,11 +26,6 @@
       "id": "sm17J2yBk1A",
       "title": "Luckfox Pico 86 #rockchip #waveshare",
       "published": "2026-12-16T11:01:24+00:00"
-    },
-    {
-      "id": "msoKLn4VNw8",
-      "title": "BEST GPIO BOARD FOR CARDPUTER #M5STACK #ESP32 #WARDRIVING",
-      "published": "2026-12-16T05:00:32+00:00"
     }
   ]
 }
