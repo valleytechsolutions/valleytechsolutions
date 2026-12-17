@@ -185,6 +185,18 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 [**25 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**10 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
+### Projects I’ve contributed to
+
+Public projects where my pull requests have been merged.
+
+| Project | Merged PRs | Latest merged PR |
+| --- | ---: | --- |
+| [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [3](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3A7h30th3r0n3%2FRaspyjack) | [#121](https://github.com/7h30th3r0n3/Raspyjack/pull/121) |
+| [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) | [3](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Abmorcelli%2FLauncher) | [#503](https://github.com/bmorcelli/Launcher/pull/503) |
+| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [16](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#1718](https://github.com/CardputerZero/packages/pull/1718) |
+| [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Askizzophrenic%2FSquachWatch-CYD) | [#170](https://github.com/skizzophrenic/SquachWatch-CYD/pull/170) |
+| [The-POOM/the_poom](https://github.com/The-POOM/the_poom) | [2](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3AThe-POOM%2Fthe_poom) | [#55](https://github.com/The-POOM/the_poom/pull/55) |
+
 <details>
 <summary>Open pull requests</summary>
 
@@ -198,12 +210,6 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 </details>
 
 <!-- CONTRIBUTIONS:END -->
-
-| Merged contribution | Pull request |
-| --- | --- |
-| Quartermaster 1.2.12 for the CardputerZero AppStore | [CardputerZero/packages #1003](https://github.com/CardputerZero/packages/pull/1003) |
-| Biscuit, JCMK and Piglet wardriving node modes for The POOM | [The-POOM/the_poom #54](https://github.com/The-POOM/the_poom/pull/54) |
-| Heltec WiFi LoRa 32 Expansion Kit V2 touchscreen and SD support | [bmorcelli/Launcher #471](https://github.com/bmorcelli/Launcher/pull/471) |
 
 <a name="toolchain"></a>
 

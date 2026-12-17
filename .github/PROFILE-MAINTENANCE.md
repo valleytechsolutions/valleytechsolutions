@@ -24,7 +24,9 @@ The README links to copies in `assets/wdgwars.svg` and `assets/wigle.png`. Each 
 
 ## Contributions
 
-The Contributions block uses GitHub's public pull request search for work authored by this account in other owners' repositories. The counters open those searches directly. The expandable list shows the most recently updated open pull request from up to four distinct repositories. Run `python3 -m scripts.update_contributions` from the repository root to refresh it. An unavailable or incomplete search preserves the last published block. The featured merged contributions are selected in the README.
+The Contributions block uses GitHub's public pull request search for work authored by this account in other owners' repositories. The counters open those searches directly. The project directory lists every repository returned by the complete merged-PR search, with a project link, a linked merged-PR count and its most recently merged PR. Projects are sorted alphabetically and grouped without case sensitivity. The expandable list shows the most recently updated open pull request from up to four distinct repositories.
+
+The directory refreshes on the existing six-hour schedule. Run `python3 -m scripts.update_contributions` from the repository root to refresh it locally. The updater checks every merged-result page, author, repository URL, closed state and merge timestamp. Incomplete searches, changed totals, duplicate results, invalid records or API failures preserve the last published block. GitHub search returns at most 1,000 results; exceeding that limit also preserves the previous block and fails the refresh instead of publishing a partial directory. The README has no separate manually maintained merged-project list.
 
 ## Visuals and links
 
