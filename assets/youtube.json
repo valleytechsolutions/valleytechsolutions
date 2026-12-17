@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-17T05:49:37.848752+00:00",
+  "checked": "2026-12-17T12:59:52.426017+00:00",
   "entries": [
+    {
+      "id": "YTWwXWaIyRk",
+      "title": "Halehound CYD Halehound.com",
+      "published": "2026-12-17T11:00:29+00:00"
+    },
     {
       "id": "ATIP4aX0SGQ",
       "title": "PINGEQUA SCOUT FULLY OPTIMIZED",
@@ -21,11 +26,6 @@
       "id": "tp71XuWIaIA",
       "title": "HellzGate C5 Wireless Survey Array - Standalone Cluster",
       "published": "2026-12-16T16:00:08+00:00"
-    },
-    {
-      "id": "sm17J2yBk1A",
-      "title": "Luckfox Pico 86 #rockchip #waveshare",
-      "published": "2026-12-16T11:01:24+00:00"
     }
   ]
 }
