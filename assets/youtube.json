@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-17T12:59:52.426017+00:00",
+  "checked": "2026-12-17T16:08:10.453050+00:00",
   "entries": [
+    {
+      "id": "bP-Ric1TUf4",
+      "title": "I Tested the Pingequa Scout Cap on Cardputer ADV and Zero",
+      "published": "2026-12-17T16:00:23+00:00"
+    },
     {
       "id": "YTWwXWaIyRk",
       "title": "Halehound CYD Halehound.com",
@@ -21,11 +26,6 @@
       "id": "anlY_i6MJN0",
       "title": "PINGEQUA SCOUT CAP EVIL FIRMWARE #M5STACK #EVIL",
       "published": "2026-12-16T17:00:21+00:00"
-    },
-    {
-      "id": "tp71XuWIaIA",
-      "title": "HellzGate C5 Wireless Survey Array - Standalone Cluster",
-      "published": "2026-12-16T16:00:08+00:00"
     }
   ]
 }

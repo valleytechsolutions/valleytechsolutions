@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="532 stars and 62 forks received across 28 original public repositories. 278 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="534 stars and 63 forks received across 28 original public repositories. 278 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=a0f45046ff3a9e1f" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=b7c78b2be65b02f3" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -134,7 +134,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | --- | ---: |
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 69 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 57 |
-| <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 51 |
+| <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 50 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 46 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
@@ -147,8 +147,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 7 |
+| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 7 |
 | <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 6 |
-| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 6 |
 | <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
 | <a href="https://github.com/valleytechsolutions/HackerPhone">HackerPhone</a> | 4 |
@@ -237,11 +237,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=bP-Ric1TUf4">I Tested the Pingequa Scout Cap on Cardputer ADV and Zero</a> <sub>2026-12-17</sub></li>
 <li><a href="https://www.youtube.com/watch?v=YTWwXWaIyRk">Halehound CYD Halehound.com</a> <sub>2026-12-17</sub></li>
 <li><a href="https://www.youtube.com/watch?v=ATIP4aX0SGQ">PINGEQUA SCOUT FULLY OPTIMIZED</a> <sub>2026-12-17</sub></li>
 <li><a href="https://www.youtube.com/watch?v=EjJ87E976Eg">TestAlert CYD #esp32</a> <sub>2026-12-16</sub></li>
 <li><a href="https://www.youtube.com/watch?v=anlY_i6MJN0">PINGEQUA SCOUT CAP EVIL FIRMWARE #M5STACK #EVIL</a> <sub>2026-12-16</sub></li>
-<li><a href="https://www.youtube.com/watch?v=tp71XuWIaIA">HellzGate C5 Wireless Survey Array - Standalone Cluster</a> <sub>2026-12-16</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
