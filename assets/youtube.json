@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-17T16:08:10.453050+00:00",
+  "checked": "2026-12-17T22:02:50.300992+00:00",
   "entries": [
+    {
+      "id": "lSG6kfBjJYc",
+      "title": "Raspyjack Compatibility with Pingequa Scout Cap #m5stack #cardputerzero #esp32",
+      "published": "2026-12-17T17:00:07+00:00"
+    },
     {
       "id": "bP-Ric1TUf4",
       "title": "I Tested the Pingequa Scout Cap on Cardputer ADV and Zero",
@@ -21,11 +26,6 @@
       "id": "EjJ87E976Eg",
       "title": "TestAlert CYD #esp32",
       "published": "2026-12-16T19:57:47+00:00"
-    },
-    {
-      "id": "anlY_i6MJN0",
-      "title": "PINGEQUA SCOUT CAP EVIL FIRMWARE #M5STACK #EVIL",
-      "published": "2026-12-16T17:00:21+00:00"
     }
   ]
 }
