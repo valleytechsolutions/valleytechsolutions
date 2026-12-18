@@ -1,31 +1,31 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-18T12:42:03.030119+00:00",
+  "checked": "2026-12-18T21:57:39.282442+00:00",
   "entries": [
+    {
+      "id": "f_GXWFkkAJA",
+      "title": "Covert Christmas Giveaway",
+      "published": "2026-12-18T18:01:59+00:00"
+    },
+    {
+      "id": "Y51hBvzf6So",
+      "title": "THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda",
+      "published": "2026-12-18T17:27:39+00:00"
+    },
+    {
+      "id": "4uSXqfrzho8",
+      "title": "This ESP32-C5 Hacking Tool Just Became a 5GHz Wardriver",
+      "published": "2026-12-18T16:00:21+00:00"
+    },
+    {
+      "id": "Q9T3nZ5OjrI",
+      "title": "Waveshare C5 Mini #esp32 #waveshare",
+      "published": "2026-12-18T14:16:53+00:00"
+    },
     {
       "id": "lwEk1W7MGlM",
       "title": "Proxmark5 Fun Indiegogo Backer Gift",
       "published": "2026-12-18T05:00:28+00:00"
-    },
-    {
-      "id": "2EQ3PMV2t7o",
-      "title": "TestAlert-CYD Live on Github #esp32 #cyd",
-      "published": "2026-12-17T22:12:01+00:00"
-    },
-    {
-      "id": "lSG6kfBjJYc",
-      "title": "Raspyjack Compatibility with Pingequa Scout Cap #m5stack #cardputerzero #esp32",
-      "published": "2026-12-17T17:00:07+00:00"
-    },
-    {
-      "id": "bP-Ric1TUf4",
-      "title": "I Tested the Pingequa Scout Cap on Cardputer ADV and Zero",
-      "published": "2026-12-17T16:00:23+00:00"
-    },
-    {
-      "id": "YTWwXWaIyRk",
-      "title": "Halehound CYD Halehound.com",
-      "published": "2026-12-17T11:00:29+00:00"
     }
   ]
 }
