@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="539 stars and 65 forks received across 28 original public repositories. 279 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="540 stars and 65 forks received across 28 original public repositories. 279 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=fed77261d77133a6" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=a46262355654f5ec" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -146,8 +146,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 17 |
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
+| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 7 |
-| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 7 |
 | <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 6 |
 | <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
@@ -184,7 +184,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**26 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**27 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 ### Projects I’ve contributed to
 
@@ -194,7 +194,7 @@ Public projects where my pull requests have been merged.
 | --- | ---: | --- |
 | [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [3](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3A7h30th3r0n3%2FRaspyjack) | [#121](https://github.com/7h30th3r0n3/Raspyjack/pull/121) |
 | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) | [3](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Abmorcelli%2FLauncher) | [#503](https://github.com/bmorcelli/Launcher/pull/503) |
-| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [17](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#1748](https://github.com/CardputerZero/packages/pull/1748) |
+| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [18](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#1760](https://github.com/CardputerZero/packages/pull/1760) |
 | [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Askizzophrenic%2FSquachWatch-CYD) | [#170](https://github.com/skizzophrenic/SquachWatch-CYD/pull/170) |
 | [The-POOM/the_poom](https://github.com/The-POOM/the_poom) | [2](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3AThe-POOM%2Fthe_poom) | [#55](https://github.com/The-POOM/the_poom/pull/55) |
 
@@ -202,10 +202,10 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update Quartermaster to 1.5.8 with Scout recovery and Waveshare launch fixes</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/124">7h30th3r0n3/Raspyjack#124</a> · Update Quartermaster to 1.5.9 with language previews and automatic Wi-Fi</li>
+<li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 <li><a href="https://github.com/pingequalab/scout-cap-firmware/pull/1">pingequalab/scout-cap-firmware#1</a> · Document Quartermaster Scout GPIO integration on CardputerZero</li>
 <li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
-<li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 </ul>
 
 </details>
