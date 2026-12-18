@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-17T22:02:50.300992+00:00",
+  "checked": "2026-12-18T05:19:38.961753+00:00",
   "entries": [
+    {
+      "id": "lwEk1W7MGlM",
+      "title": "Proxmark5 Fun Indiegogo Backer Gift",
+      "published": "2026-12-18T05:00:28+00:00"
+    },
+    {
+      "id": "2EQ3PMV2t7o",
+      "title": "TestAlert-CYD Live on Github #esp32 #cyd",
+      "published": "2026-12-17T22:12:01+00:00"
+    },
     {
       "id": "lSG6kfBjJYc",
       "title": "Raspyjack Compatibility with Pingequa Scout Cap #m5stack #cardputerzero #esp32",
@@ -16,16 +26,6 @@
       "id": "YTWwXWaIyRk",
       "title": "Halehound CYD Halehound.com",
       "published": "2026-12-17T11:00:29+00:00"
-    },
-    {
-      "id": "ATIP4aX0SGQ",
-      "title": "PINGEQUA SCOUT FULLY OPTIMIZED",
-      "published": "2026-12-17T02:33:56+00:00"
-    },
-    {
-      "id": "EjJ87E976Eg",
-      "title": "TestAlert CYD #esp32",
-      "published": "2026-12-16T19:57:47+00:00"
     }
   ]
 }
