@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="547 stars and 65 forks received across 28 original public repositories. 284 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="548 stars and 66 forks received across 28 original public repositories. 284 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=d9584546eb012d25" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=2ac1cae4eb60c5b2" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=251c8ba48f5e6032" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=149938bb9139c720" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -138,7 +138,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 51 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 48 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
-| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 34 |
+| <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 33 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 26 |
@@ -239,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=D4g-Lcp31pE">M5stack Core P4X #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QyCi1mwNtNk">Quartermaster Updates #wardriving #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QZaZRTg-FZw">NYANBOX for Counter surveillance #esp32 #nyanbox</a> <sub>2026-12-18</sub></li>
 <li><a href="https://www.youtube.com/watch?v=Y51hBvzf6So">THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda</a> <sub>2026-12-18</sub></li>
 <li><a href="https://www.youtube.com/watch?v=4uSXqfrzho8">This ESP32-C5 Hacking Tool Just Became a 5GHz Wardriver</a> <sub>2026-12-18</sub></li>
-<li><a href="https://www.youtube.com/watch?v=Q9T3nZ5OjrI">Waveshare C5 Mini #esp32 #waveshare</a> <sub>2026-12-18</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
