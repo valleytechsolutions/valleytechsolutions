@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-19T12:01:28.198572+00:00",
+  "checked": "2026-12-19T17:01:32.882933+00:00",
   "entries": [
+    {
+      "id": "pN2rU-uQAQU",
+      "title": "Hacker's Nightlight: A WiFi Pineapple Hidden in a Light Bulb",
+      "published": "2026-12-19T16:00:00+00:00"
+    },
     {
       "id": "D4g-Lcp31pE",
       "title": "M5stack Core P4X #m5stack #esp32",
@@ -21,11 +26,6 @@
       "id": "Y51hBvzf6So",
       "title": "THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda",
       "published": "2026-12-18T17:27:39+00:00"
-    },
-    {
-      "id": "4uSXqfrzho8",
-      "title": "This ESP32-C5 Hacking Tool Just Became a 5GHz Wardriver",
-      "published": "2026-12-18T16:00:21+00:00"
     }
   ]
 }

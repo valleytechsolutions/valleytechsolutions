@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="548 stars and 66 forks received across 28 original public repositories. 284 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="549 stars and 66 forks received across 28 original public repositories. 285 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=2ac1cae4eb60c5b2" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=32349b93e30be7ce" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -142,7 +142,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 33 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 26 |
-| <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 19 |
+| <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 20 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 17 |
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 14 |
 | <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 9 |
@@ -239,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=pN2rU-uQAQU">Hacker&#x27;s Nightlight: A WiFi Pineapple Hidden in a Light Bulb</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=D4g-Lcp31pE">M5stack Core P4X #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QyCi1mwNtNk">Quartermaster Updates #wardriving #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QZaZRTg-FZw">NYANBOX for Counter surveillance #esp32 #nyanbox</a> <sub>2026-12-18</sub></li>
 <li><a href="https://www.youtube.com/watch?v=Y51hBvzf6So">THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda</a> <sub>2026-12-18</sub></li>
-<li><a href="https://www.youtube.com/watch?v=4uSXqfrzho8">This ESP32-C5 Hacking Tool Just Became a 5GHz Wardriver</a> <sub>2026-12-18</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
