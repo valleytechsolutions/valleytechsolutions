@@ -1,11 +1,16 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-18T21:57:39.282442+00:00",
+  "checked": "2026-12-19T05:08:51.938329+00:00",
   "entries": [
     {
-      "id": "f_GXWFkkAJA",
-      "title": "Covert Christmas Giveaway",
-      "published": "2026-12-18T18:01:59+00:00"
+      "id": "QyCi1mwNtNk",
+      "title": "Quartermaster Updates #wardriving #m5stack #esp32",
+      "published": "2026-12-19T05:00:02+00:00"
+    },
+    {
+      "id": "QZaZRTg-FZw",
+      "title": "NYANBOX for Counter surveillance #esp32 #nyanbox",
+      "published": "2026-12-18T22:30:03+00:00"
     },
     {
       "id": "Y51hBvzf6So",
@@ -21,11 +26,6 @@
       "id": "Q9T3nZ5OjrI",
       "title": "Waveshare C5 Mini #esp32 #waveshare",
       "published": "2026-12-18T14:16:53+00:00"
-    },
-    {
-      "id": "lwEk1W7MGlM",
-      "title": "Proxmark5 Fun Indiegogo Backer Gift",
-      "published": "2026-12-18T05:00:28+00:00"
     }
   ]
 }

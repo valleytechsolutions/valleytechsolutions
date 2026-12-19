@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="545 stars and 65 forks received across 28 original public repositories. 281 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="547 stars and 65 forks received across 28 original public repositories. 284 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=c47dd78f517f41e5" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=d9584546eb012d25" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -132,10 +132,10 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 72 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 73 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 57 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 50 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 51 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 48 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 34 |
@@ -171,6 +171,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 0 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Highboy">Quartermaster-Highboy</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 0 |
@@ -238,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=f_GXWFkkAJA">Covert Christmas Giveaway</a> <sub>2026-12-18</sub></li>
+<li><a href="https://www.youtube.com/watch?v=QyCi1mwNtNk">Quartermaster Updates #wardriving #m5stack #esp32</a> <sub>2026-12-19</sub></li>
+<li><a href="https://www.youtube.com/watch?v=QZaZRTg-FZw">NYANBOX for Counter surveillance #esp32 #nyanbox</a> <sub>2026-12-18</sub></li>
 <li><a href="https://www.youtube.com/watch?v=Y51hBvzf6So">THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda</a> <sub>2026-12-18</sub></li>
 <li><a href="https://www.youtube.com/watch?v=4uSXqfrzho8">This ESP32-C5 Hacking Tool Just Became a 5GHz Wardriver</a> <sub>2026-12-18</sub></li>
 <li><a href="https://www.youtube.com/watch?v=Q9T3nZ5OjrI">Waveshare C5 Mini #esp32 #waveshare</a> <sub>2026-12-18</sub></li>
-<li><a href="https://www.youtube.com/watch?v=lwEk1W7MGlM">Proxmark5 Fun Indiegogo Backer Gift</a> <sub>2026-12-18</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
