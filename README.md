@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=32349b93e30be7ce" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=53e08935188710dd" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -239,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=KqhN8c7tjjE">Highboy Wardriving Beta Simulator</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=pN2rU-uQAQU">Hacker&#x27;s Nightlight: A WiFi Pineapple Hidden in a Light Bulb</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=D4g-Lcp31pE">M5stack Core P4X #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QyCi1mwNtNk">Quartermaster Updates #wardriving #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QZaZRTg-FZw">NYANBOX for Counter surveillance #esp32 #nyanbox</a> <sub>2026-12-18</sub></li>
-<li><a href="https://www.youtube.com/watch?v=Y51hBvzf6So">THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda</a> <sub>2026-12-18</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

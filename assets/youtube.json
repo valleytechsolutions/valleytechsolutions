@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-19T17:01:32.882933+00:00",
+  "checked": "2026-12-19T21:15:45.991370+00:00",
   "entries": [
+    {
+      "id": "KqhN8c7tjjE",
+      "title": "Highboy Wardriving Beta Simulator",
+      "published": "2026-12-19T17:20:34+00:00"
+    },
     {
       "id": "pN2rU-uQAQU",
       "title": "Hacker's Nightlight: A WiFi Pineapple Hidden in a Light Bulb",
@@ -21,11 +26,6 @@
       "id": "QZaZRTg-FZw",
       "title": "NYANBOX for Counter surveillance #esp32 #nyanbox",
       "published": "2026-12-18T22:30:03+00:00"
-    },
-    {
-      "id": "Y51hBvzf6So",
-      "title": "THE NEW ESP-Mosiaco is here! #esp32 #espressif #makerpropaganda",
-      "published": "2026-12-18T17:27:39+00:00"
     }
   ]
 }
