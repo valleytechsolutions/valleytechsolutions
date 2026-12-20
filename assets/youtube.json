@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-20T04:57:16.394506+00:00",
+  "checked": "2026-12-20T12:12:14.318737+00:00",
   "entries": [
+    {
+      "id": "tRA31pAGTdY",
+      "title": "Up2Stream Amp 2.1",
+      "published": "2026-12-20T11:00:21+00:00"
+    },
+    {
+      "id": "RowZ21gmoME",
+      "title": "Bolton Dart Wifi Antennas On Wifi Adapters?",
+      "published": "2026-12-20T04:46:08+00:00"
+    },
     {
       "id": "tZxJGQo7DgU",
       "title": "Awok X Halehound #esp32 #halehound",
@@ -16,16 +26,6 @@
       "id": "pN2rU-uQAQU",
       "title": "Hacker's Nightlight: A WiFi Pineapple Hidden in a Light Bulb",
       "published": "2026-12-19T16:00:00+00:00"
-    },
-    {
-      "id": "D4g-Lcp31pE",
-      "title": "M5stack Core P4X #m5stack #esp32",
-      "published": "2026-12-19T11:00:19+00:00"
-    },
-    {
-      "id": "QyCi1mwNtNk",
-      "title": "Quartermaster Updates #wardriving #m5stack #esp32",
-      "published": "2026-12-19T05:00:02+00:00"
     }
   ]
 }
