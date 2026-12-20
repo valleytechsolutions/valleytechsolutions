@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=81a9ee926c6376d1" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=e6bd73d96be3e1e5" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -239,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=6gzuvhGL_yE">I Tested a Window Security Camera So You Don&#x27;t Have To</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=tRA31pAGTdY">Up2Stream Amp 2.1</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=RowZ21gmoME">Bolton Dart Wifi Antennas On Wifi Adapters?</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=tZxJGQo7DgU">Awok X Halehound #esp32 #halehound</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=KqhN8c7tjjE">Highboy Wardriving Beta Simulator</a> <sub>2026-12-19</sub></li>
-<li><a href="https://www.youtube.com/watch?v=pN2rU-uQAQU">Hacker&#x27;s Nightlight: A WiFi Pineapple Hidden in a Light Bulb</a> <sub>2026-12-19</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
