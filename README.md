@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="549 stars and 66 forks received across 28 original public repositories. 285 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="550 stars and 66 forks received across 28 original public repositories. 285 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=53e08935188710dd" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=82616cf1494849aa" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -132,7 +132,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 73 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 74 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 57 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 51 |
@@ -167,12 +167,12 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/quartermaster-lite">quartermaster-lite</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Highboy">Quartermaster-Highboy</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 0 |
@@ -239,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=tZxJGQo7DgU">Awok X Halehound #esp32 #halehound</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=KqhN8c7tjjE">Highboy Wardriving Beta Simulator</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=pN2rU-uQAQU">Hacker&#x27;s Nightlight: A WiFi Pineapple Hidden in a Light Bulb</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=D4g-Lcp31pE">M5stack Core P4X #m5stack #esp32</a> <sub>2026-12-19</sub></li>
 <li><a href="https://www.youtube.com/watch?v=QyCi1mwNtNk">Quartermaster Updates #wardriving #m5stack #esp32</a> <sub>2026-12-19</sub></li>
-<li><a href="https://www.youtube.com/watch?v=QZaZRTg-FZw">NYANBOX for Counter surveillance #esp32 #nyanbox</a> <sub>2026-12-18</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

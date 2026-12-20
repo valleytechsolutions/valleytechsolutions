@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-19T21:15:45.991370+00:00",
+  "checked": "2026-12-20T04:57:16.394506+00:00",
   "entries": [
+    {
+      "id": "tZxJGQo7DgU",
+      "title": "Awok X Halehound #esp32 #halehound",
+      "published": "2026-12-19T22:56:33+00:00"
+    },
     {
       "id": "KqhN8c7tjjE",
       "title": "Highboy Wardriving Beta Simulator",
@@ -21,11 +26,6 @@
       "id": "QyCi1mwNtNk",
       "title": "Quartermaster Updates #wardriving #m5stack #esp32",
       "published": "2026-12-19T05:00:02+00:00"
-    },
-    {
-      "id": "QZaZRTg-FZw",
-      "title": "NYANBOX for Counter surveillance #esp32 #nyanbox",
-      "published": "2026-12-18T22:30:03+00:00"
     }
   ]
 }
