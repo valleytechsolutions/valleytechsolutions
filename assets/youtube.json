@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-20T17:19:37.161254+00:00",
+  "checked": "2026-12-20T21:34:58.815165+00:00",
   "entries": [
+    {
+      "id": "WA8qn_Rp970",
+      "title": "HellzGate C5 Cluster Update #wardriving #esp32 #seeedstudio",
+      "published": "2026-12-20T21:20:56+00:00"
+    },
+    {
+      "id": "P1rSf5HzYkQ",
+      "title": "Hak5 Pager Netrider",
+      "published": "2026-12-20T19:12:39+00:00"
+    },
     {
       "id": "6gzuvhGL_yE",
       "title": "I Tested a Window Security Camera So You Don't Have To",
@@ -16,16 +26,6 @@
       "id": "RowZ21gmoME",
       "title": "Bolton Dart Wifi Antennas On Wifi Adapters?",
       "published": "2026-12-20T04:46:08+00:00"
-    },
-    {
-      "id": "tZxJGQo7DgU",
-      "title": "Awok X Halehound #esp32 #halehound",
-      "published": "2026-12-19T22:56:33+00:00"
-    },
-    {
-      "id": "KqhN8c7tjjE",
-      "title": "Highboy Wardriving Beta Simulator",
-      "published": "2026-12-19T17:20:34+00:00"
     }
   ]
 }

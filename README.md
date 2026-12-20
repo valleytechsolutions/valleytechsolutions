@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="552 stars and 66 forks received across 28 original public repositories. 285 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="552 stars and 66 forks received across 28 original public repositories. 286 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=e6bd73d96be3e1e5" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=93d0ad179ece221b" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -239,11 +239,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=WA8qn_Rp970">HellzGate C5 Cluster Update #wardriving #esp32 #seeedstudio</a> <sub>2026-12-20</sub></li>
+<li><a href="https://www.youtube.com/watch?v=P1rSf5HzYkQ">Hak5 Pager Netrider</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=6gzuvhGL_yE">I Tested a Window Security Camera So You Don&#x27;t Have To</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=tRA31pAGTdY">Up2Stream Amp 2.1</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=RowZ21gmoME">Bolton Dart Wifi Antennas On Wifi Adapters?</a> <sub>2026-12-20</sub></li>
-<li><a href="https://www.youtube.com/watch?v=tZxJGQo7DgU">Awok X Halehound #esp32 #halehound</a> <sub>2026-12-19</sub></li>
-<li><a href="https://www.youtube.com/watch?v=KqhN8c7tjjE">Highboy Wardriving Beta Simulator</a> <sub>2026-12-19</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
