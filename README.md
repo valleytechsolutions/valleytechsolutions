@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="552 stars and 66 forks received across 28 original public repositories. 286 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="553 stars and 66 forks received across 28 original public repositories. 287 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=93d0ad179ece221b" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=dcda08cf05130178" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -135,7 +135,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 75 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 57 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 51 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 49 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
@@ -170,6 +170,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
+| <a href="https://github.com/valleytechsolutions/esp32-c5-companion">esp32-c5-companion</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 0 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Highboy">Quartermaster-Highboy</a> <sub>fork</sub> | 0 |
@@ -185,7 +186,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**29 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**29 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**12 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 ### Projects I’ve contributed to
 
@@ -203,10 +204,10 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
+<li><a href="https://github.com/pingequalab/esp32-c5-companion/pull/1">pingequalab/esp32-c5-companion#1</a> · Add native Quartermaster ESP-NOW hub support</li>
 <li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update Quartermaster to 1.5.11 with Scout recovery and DIY lists</li>
 <li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 <li><a href="https://github.com/pingequalab/scout-cap-firmware/pull/1">pingequalab/scout-cap-firmware#1</a> · Document Quartermaster Scout GPIO integration on CardputerZero</li>
-<li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
 </ul>
 
 </details>
@@ -239,11 +240,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=a365CJhE0yw">MONSTER CARDPUTER ZERO BUILD</a> <sub>2026-12-21</sub></li>
+<li><a href="https://www.youtube.com/watch?v=VeQ8isa7p8U">Pocket Chip Quartermaster #allwinner #cyberdeck #wardriving</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=WA8qn_Rp970">HellzGate C5 Cluster Update #wardriving #esp32 #seeedstudio</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=P1rSf5HzYkQ">Hak5 Pager Netrider</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=6gzuvhGL_yE">I Tested a Window Security Camera So You Don&#x27;t Have To</a> <sub>2026-12-20</sub></li>
-<li><a href="https://www.youtube.com/watch?v=tRA31pAGTdY">Up2Stream Amp 2.1</a> <sub>2026-12-20</sub></li>
-<li><a href="https://www.youtube.com/watch?v=RowZ21gmoME">Bolton Dart Wifi Antennas On Wifi Adapters?</a> <sub>2026-12-20</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

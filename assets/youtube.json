@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-20T21:34:58.815165+00:00",
+  "checked": "2026-12-21T05:37:17.606266+00:00",
   "entries": [
+    {
+      "id": "a365CJhE0yw",
+      "title": "MONSTER CARDPUTER ZERO BUILD",
+      "published": "2026-12-21T03:46:00+00:00"
+    },
+    {
+      "id": "VeQ8isa7p8U",
+      "title": "Pocket Chip Quartermaster #allwinner #cyberdeck #wardriving",
+      "published": "2026-12-20T22:52:44+00:00"
+    },
     {
       "id": "WA8qn_Rp970",
       "title": "HellzGate C5 Cluster Update #wardriving #esp32 #seeedstudio",
@@ -16,16 +26,6 @@
       "id": "6gzuvhGL_yE",
       "title": "I Tested a Window Security Camera So You Don't Have To",
       "published": "2026-12-20T16:00:23+00:00"
-    },
-    {
-      "id": "tRA31pAGTdY",
-      "title": "Up2Stream Amp 2.1",
-      "published": "2026-12-20T11:00:21+00:00"
-    },
-    {
-      "id": "RowZ21gmoME",
-      "title": "Bolton Dart Wifi Antennas On Wifi Adapters?",
-      "published": "2026-12-20T04:46:08+00:00"
     }
   ]
 }
