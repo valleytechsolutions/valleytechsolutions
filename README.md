@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=dcda08cf05130178" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=1cf164e819f93407" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -240,11 +240,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=mnEwb3699MY">M5stack Unit Cam #m5stack</a> <sub>2026-12-21</sub></li>
 <li><a href="https://www.youtube.com/watch?v=a365CJhE0yw">MONSTER CARDPUTER ZERO BUILD</a> <sub>2026-12-21</sub></li>
 <li><a href="https://www.youtube.com/watch?v=VeQ8isa7p8U">Pocket Chip Quartermaster #allwinner #cyberdeck #wardriving</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=WA8qn_Rp970">HellzGate C5 Cluster Update #wardriving #esp32 #seeedstudio</a> <sub>2026-12-20</sub></li>
 <li><a href="https://www.youtube.com/watch?v=P1rSf5HzYkQ">Hak5 Pager Netrider</a> <sub>2026-12-20</sub></li>
-<li><a href="https://www.youtube.com/watch?v=6gzuvhGL_yE">I Tested a Window Security Camera So You Don&#x27;t Have To</a> <sub>2026-12-20</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
