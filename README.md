@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="553 stars and 66 forks received across 28 original public repositories. 287 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="576 stars and 66 forks received across 28 original public repositories. 289 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=1cf164e819f93407" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=27c7e85abd4c30b3" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=0e5f0cdcde11013e" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=ac0ade6733423b54" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -133,50 +133,50 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | Public repository | Stars |
 | --- | ---: |
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 75 |
-| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 57 |
+| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 58 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 53 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 52 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 49 |
-| <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 39 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 51 |
+| <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 40 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
-| <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 33 |
-| <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 27 |
-| <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 26 |
+| <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 34 |
+| <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 28 |
+| <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 20 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 17 |
-| <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 14 |
-| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 9 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 18 |
+| <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 15 |
+| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 10 |
+| <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
-| <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 7 |
-| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 6 |
-| <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 5 |
-| <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 4 |
+| <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 7 |
+| <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 6 |
+| <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 5 |
+| <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 5 |
+| <a href="https://github.com/valleytechsolutions/Raspyjack">Raspyjack</a> <sub>fork</sub> | 5 |
+| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 4 |
+| <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 4 |
 | <a href="https://github.com/valleytechsolutions/HackerPhone">HackerPhone</a> | 4 |
-| <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 4 |
-| <a href="https://github.com/valleytechsolutions/Raspyjack">Raspyjack</a> <sub>fork</sub> | 4 |
-| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 3 |
-| <a href="https://github.com/valleytechsolutions/ESP32-S3-Touch-AMOLED-1.75C">ESP32-S3-Touch-AMOLED-1.75C</a> <sub>fork</sub> | 3 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 3 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-PocketCHIP">Quartermaster-PocketCHIP</a> | 3 |
-| <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 2 |
-| <a href="https://github.com/valleytechsolutions/Launcher">Launcher</a> <sub>fork</sub> | 2 |
-| <a href="https://github.com/valleytechsolutions/PM0">PM0</a> | 2 |
-| <a href="https://github.com/valleytechsolutions/Ragnar-PhotoPainter">Ragnar-PhotoPainter</a> <sub>fork</sub> | 2 |
-| <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 2 |
-| <a href="https://github.com/valleytechsolutions/ARGONs-Quartermaster">ARGONs-Quartermaster</a> | 1 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 1 |
-| <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 1 |
-| <a href="https://github.com/valleytechsolutions/quartermaster-lite">quartermaster-lite</a> | 1 |
-| <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 1 |
-| <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 0 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Pager">Quartermaster-Pager</a> | 4 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-PocketCHIP">Quartermaster-PocketCHIP</a> | 4 |
+| <a href="https://github.com/valleytechsolutions/Cerberus-Sentinel">Cerberus-Sentinel</a> <sub>fork</sub> | 3 |
+| <a href="https://github.com/valleytechsolutions/Launcher">Launcher</a> <sub>fork</sub> | 3 |
+| <a href="https://github.com/valleytechsolutions/PM0">PM0</a> | 3 |
+| <a href="https://github.com/valleytechsolutions/Ragnar-PhotoPainter">Ragnar-PhotoPainter</a> <sub>fork</sub> | 3 |
+| <a href="https://github.com/valleytechsolutions/wifipineapplepager-payloads">wifipineapplepager-payloads</a> <sub>fork</sub> | 3 |
+| <a href="https://github.com/valleytechsolutions/ARGONs-Quartermaster">ARGONs-Quartermaster</a> | 2 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector-Flasher">Dragon-Detector-Flasher</a> | 2 |
+| <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/quartermaster-lite">quartermaster-lite</a> | 2 |
+| <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 1 |
+| <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Highboy">Quartermaster-Highboy</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 1 |
+| <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/esp32-c5-companion">esp32-c5-companion</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Highboy">Quartermaster-Highboy</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 0 |
-| <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 0 |
 
 <!-- STARS:END -->
 
@@ -186,7 +186,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**29 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**12 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**30 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**12 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 ### Projects I’ve contributed to
 
@@ -196,7 +196,7 @@ Public projects where my pull requests have been merged.
 | --- | ---: | --- |
 | [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [4](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3A7h30th3r0n3%2FRaspyjack) | [#124](https://github.com/7h30th3r0n3/Raspyjack/pull/124) |
 | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) | [3](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Abmorcelli%2FLauncher) | [#503](https://github.com/bmorcelli/Launcher/pull/503) |
-| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [19](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#1821](https://github.com/CardputerZero/packages/pull/1821) |
+| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [20](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#1862](https://github.com/CardputerZero/packages/pull/1862) |
 | [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Askizzophrenic%2FSquachWatch-CYD) | [#170](https://github.com/skizzophrenic/SquachWatch-CYD/pull/170) |
 | [The-POOM/the_poom](https://github.com/The-POOM/the_poom) | [2](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3AThe-POOM%2Fthe_poom) | [#55](https://github.com/The-POOM/the_poom/pull/55) |
 
@@ -204,10 +204,10 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/pingequalab/esp32-c5-companion/pull/1">pingequalab/esp32-c5-companion#1</a> · Add native Quartermaster ESP-NOW hub support</li>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update Quartermaster to 1.5.11 with Scout recovery and DIY lists</li>
-<li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.12</li>
 <li><a href="https://github.com/pingequalab/scout-cap-firmware/pull/1">pingequalab/scout-cap-firmware#1</a> · Document Quartermaster Scout GPIO integration on CardputerZero</li>
+<li><a href="https://github.com/pingequalab/esp32-c5-companion/pull/1">pingequalab/esp32-c5-companion#1</a> · Add native Quartermaster hub support and observation timing</li>
+<li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 </ul>
 
 </details>
@@ -240,11 +240,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=mnEwb3699MY">M5stack Unit Cam #m5stack</a> <sub>2026-12-21</sub></li>
-<li><a href="https://www.youtube.com/watch?v=a365CJhE0yw">MONSTER CARDPUTER ZERO BUILD</a> <sub>2026-12-21</sub></li>
-<li><a href="https://www.youtube.com/watch?v=VeQ8isa7p8U">Pocket Chip Quartermaster #allwinner #cyberdeck #wardriving</a> <sub>2026-12-20</sub></li>
-<li><a href="https://www.youtube.com/watch?v=WA8qn_Rp970">HellzGate C5 Cluster Update #wardriving #esp32 #seeedstudio</a> <sub>2026-12-20</sub></li>
-<li><a href="https://www.youtube.com/watch?v=P1rSf5HzYkQ">Hak5 Pager Netrider</a> <sub>2026-12-20</sub></li>
+<li><a href="https://www.youtube.com/watch?v=kzGTWmzqAcM">DETECT IF YOU ARE BEING TRACKED</a> <sub>2026-12-21</sub></li>
+<li><a href="https://www.youtube.com/watch?v=rkIzqTM2A2Y">TypixDeck Landed!</a> <sub>2026-12-21</sub></li>
+<li><a href="https://www.youtube.com/watch?v=HVQTmSH9MkE">Detect Drones With Marauder V8 #dronedetection #esp32</a> <sub>2026-12-21</sub></li>
+<li><a href="https://www.youtube.com/watch?v=F_vu0aNozeU">$13 Nightlight Project That Detects Hackers #seeed #xiao</a> <sub>2026-12-21</sub></li>
+<li><a href="https://www.youtube.com/watch?v=trJlTJHk2OU">I Turned a $30 ESP32 Smartwatch Into a Hacker Watch</a> <sub>2026-12-21</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
