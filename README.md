@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="578 stars and 69 forks received across 28 original public repositories. 291 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="580 stars and 69 forks received across 28 original public repositories. 292 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=a68e0aed70eb9c95" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=42f621599598f307" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -133,7 +133,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | Public repository | Stars |
 | --- | ---: |
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 75 |
-| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 58 |
+| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 60 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 53 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 53 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
@@ -186,7 +186,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**31 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**32 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**10 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 ### Projects I’ve contributed to
 
@@ -197,6 +197,7 @@ Public projects where my pull requests have been merged.
 | [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [4](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3A7h30th3r0n3%2FRaspyjack) | [#124](https://github.com/7h30th3r0n3/Raspyjack/pull/124) |
 | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) | [3](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Abmorcelli%2FLauncher) | [#503](https://github.com/bmorcelli/Launcher/pull/503) |
 | [CardputerZero/packages](https://github.com/CardputerZero/packages) | [20](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#1862](https://github.com/CardputerZero/packages/pull/1862) |
+| [pingequalab/esp32-c5-companion](https://github.com/pingequalab/esp32-c5-companion) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Apingequalab%2Fesp32-c5-companion) | [#1](https://github.com/pingequalab/esp32-c5-companion/pull/1) |
 | [pingequalab/scout-cap-firmware](https://github.com/pingequalab/scout-cap-firmware) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Apingequalab%2Fscout-cap-firmware) | [#1](https://github.com/pingequalab/scout-cap-firmware/pull/1) |
 | [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Askizzophrenic%2FSquachWatch-CYD) | [#170](https://github.com/skizzophrenic/SquachWatch-CYD/pull/170) |
 | [The-POOM/the_poom](https://github.com/The-POOM/the_poom) | [2](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3AThe-POOM%2Fthe_poom) | [#55](https://github.com/The-POOM/the_poom/pull/55) |
@@ -205,10 +206,10 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
-<li><a href="https://github.com/pingequalab/esp32-c5-companion/pull/1">pingequalab/esp32-c5-companion#1</a> · Add native Quartermaster hub support and observation timing</li>
 <li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.12</li>
 <li><a href="https://github.com/bmorcelli/Launcher/pull/507">bmorcelli/Launcher#507</a> · Add ESP-Mosaico CoreBoard v1.2 support for ESP32-S31</li>
 <li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
+<li><a href="https://github.com/hak5/wifipineapplepager-payloads/pull/404">hak5/wifipineapplepager-payloads#404</a> · Add LORA-Pager-Pipe receive-only LoRa recorder</li>
 </ul>
 
 </details>
@@ -241,11 +242,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=f97qBCwkqPU">Twas 3 days before Christmas</a> <sub>2026-12-22</sub></li>
+<li><a href="https://www.youtube.com/watch?v=Fh01PNduqi8">TypixDeck Pocket Linux PC</a> <sub>2026-12-22</sub></li>
+<li><a href="https://www.youtube.com/watch?v=pp23klXT74Y">DIY Pi Recon Build</a> <sub>2026-12-22</sub></li>
+<li><a href="https://www.youtube.com/watch?v=5m85-5zq3Og">WiFi Pineapple Pager Wardriving Just Got Insane: GPS Mod Pro &amp; NETRIDER</a> <sub>2026-12-22</sub></li>
 <li><a href="https://www.youtube.com/watch?v=uUCPmzPRiYM">M5STACK STAMPC5 Easy 5ghz Node #esp32</a> <sub>2026-12-22</sub></li>
-<li><a href="https://www.youtube.com/watch?v=Hw-rBRrNJaE">One of the Best Wifi Adapters</a> <sub>2026-12-22</sub></li>
-<li><a href="https://www.youtube.com/watch?v=kzGTWmzqAcM">DETECT IF YOU ARE BEING TRACKED</a> <sub>2026-12-21</sub></li>
-<li><a href="https://www.youtube.com/watch?v=rkIzqTM2A2Y">TypixDeck Landed!</a> <sub>2026-12-21</sub></li>
-<li><a href="https://www.youtube.com/watch?v=HVQTmSH9MkE">Detect Drones With Marauder V8 #dronedetection #esp32</a> <sub>2026-12-21</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
