@@ -1,7 +1,22 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-23T13:45:44.205308+00:00",
+  "checked": "2026-12-23T22:54:31.696999+00:00",
   "entries": [
+    {
+      "id": "wFBNXO-S0Z8",
+      "title": "Join Me for PCBA",
+      "published": "2026-12-23T21:03:03+00:00"
+    },
+    {
+      "id": "ZUK8pJfsBtM",
+      "title": "ESP32-P4 Knob Wall Clock",
+      "published": "2026-12-23T20:35:43+00:00"
+    },
+    {
+      "id": "H5cwcXEFJbI",
+      "title": "ESP-Mosiaco Espressif's NEW ESP32-S31 iOT Device",
+      "published": "2026-12-23T16:00:02+00:00"
+    },
     {
       "id": "S9m2gtHkSLk",
       "title": "Waveshare 1.75in Amoled #esp32",
@@ -11,21 +26,6 @@
       "id": "X2o9ezgABEU",
       "title": "Xiao RP2040 Plus #seeed",
       "published": "2026-12-23T03:38:30+00:00"
-    },
-    {
-      "id": "Fh01PNduqi8",
-      "title": "TypixDeck Pocket Linux PC",
-      "published": "2026-12-22T21:38:43+00:00"
-    },
-    {
-      "id": "pp23klXT74Y",
-      "title": "DIY Pi Recon Build",
-      "published": "2026-12-22T18:17:59+00:00"
-    },
-    {
-      "id": "5m85-5zq3Og",
-      "title": "WiFi Pineapple Pager Wardriving Just Got Insane: GPS Mod Pro & NETRIDER",
-      "published": "2026-12-22T16:00:17+00:00"
     }
   ]
 }
