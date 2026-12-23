@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="580 stars and 69 forks received across 28 original public repositories. 292 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="581 stars and 69 forks received across 28 original public repositories. 292 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=42f621599598f307" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=5ee8995c49d0bef4" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=b9eac1fa011e5ce8" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=31c8d5c0618b8965" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -134,8 +134,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | --- | ---: |
 | <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 75 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 60 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 54 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 53 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 53 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 40 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
