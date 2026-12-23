@@ -1,11 +1,16 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-22T23:04:23.438115+00:00",
+  "checked": "2026-12-23T13:45:44.205308+00:00",
   "entries": [
     {
-      "id": "f97qBCwkqPU",
-      "title": "Twas 3 days before Christmas",
-      "published": "2026-12-22T22:26:17+00:00"
+      "id": "S9m2gtHkSLk",
+      "title": "Waveshare 1.75in Amoled #esp32",
+      "published": "2026-12-23T11:00:34+00:00"
+    },
+    {
+      "id": "X2o9ezgABEU",
+      "title": "Xiao RP2040 Plus #seeed",
+      "published": "2026-12-23T03:38:30+00:00"
     },
     {
       "id": "Fh01PNduqi8",
@@ -21,11 +26,6 @@
       "id": "5m85-5zq3Og",
       "title": "WiFi Pineapple Pager Wardriving Just Got Insane: GPS Mod Pro & NETRIDER",
       "published": "2026-12-22T16:00:17+00:00"
-    },
-    {
-      "id": "uUCPmzPRiYM",
-      "title": "M5STACK STAMPC5 Easy 5ghz Node #esp32",
-      "published": "2026-12-22T11:00:06+00:00"
     }
   ]
 }
