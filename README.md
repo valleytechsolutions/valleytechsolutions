@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="586 stars and 68 forks received across 28 original public repositories. 295 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="586 stars and 68 forks received across 28 original public repositories. 296 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=5cfeff5adfafc41d" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=6315299e3649a08e" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=b7edb84f3b10036e" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=7a32edc398113f60" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -242,11 +242,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=wFBNXO-S0Z8">Join Me for PCBA</a> <sub>2026-12-23</sub></li>
+<li><a href="https://www.youtube.com/watch?v=NS4ZNB9Fryk">TypixDeck Pocket Cyberdeck #raspberrypi #cyberdeck</a> <sub>2026-12-24</sub></li>
+<li><a href="https://www.youtube.com/watch?v=6M6VPv3AYbk">Seeed Studio Wio Terminal #seeedstudio</a> <sub>2026-12-23</sub></li>
 <li><a href="https://www.youtube.com/watch?v=ZUK8pJfsBtM">ESP32-P4 Knob Wall Clock</a> <sub>2026-12-23</sub></li>
 <li><a href="https://www.youtube.com/watch?v=H5cwcXEFJbI">ESP-Mosiaco Espressif&#x27;s NEW ESP32-S31 iOT Device</a> <sub>2026-12-23</sub></li>
 <li><a href="https://www.youtube.com/watch?v=S9m2gtHkSLk">Waveshare 1.75in Amoled #esp32</a> <sub>2026-12-23</sub></li>
-<li><a href="https://www.youtube.com/watch?v=X2o9ezgABEU">Xiao RP2040 Plus #seeed</a> <sub>2026-12-23</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

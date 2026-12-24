@@ -1,11 +1,16 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-23T22:54:31.696999+00:00",
+  "checked": "2026-12-24T06:00:21.013244+00:00",
   "entries": [
     {
-      "id": "wFBNXO-S0Z8",
-      "title": "Join Me for PCBA",
-      "published": "2026-12-23T21:03:03+00:00"
+      "id": "NS4ZNB9Fryk",
+      "title": "TypixDeck Pocket Cyberdeck #raspberrypi #cyberdeck",
+      "published": "2026-12-24T05:00:35+00:00"
+    },
+    {
+      "id": "6M6VPv3AYbk",
+      "title": "Seeed Studio Wio Terminal #seeedstudio",
+      "published": "2026-12-23T23:10:37+00:00"
     },
     {
       "id": "ZUK8pJfsBtM",
@@ -21,11 +26,6 @@
       "id": "S9m2gtHkSLk",
       "title": "Waveshare 1.75in Amoled #esp32",
       "published": "2026-12-23T11:00:34+00:00"
-    },
-    {
-      "id": "X2o9ezgABEU",
-      "title": "Xiao RP2040 Plus #seeed",
-      "published": "2026-12-23T03:38:30+00:00"
     }
   ]
 }
