@@ -1,31 +1,31 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-24T13:50:09.896760+00:00",
+  "checked": "2026-12-24T22:51:34.973423+00:00",
   "entries": [
+    {
+      "id": "K2qHZ5fr_HE",
+      "title": "CYD BATTERY GPS BOARD #ESP32 #CYD",
+      "published": "2026-12-24T22:30:11+00:00"
+    },
+    {
+      "id": "KX3yXr3IyRE",
+      "title": "Justcallmekoko's BFFB 2 #flipperzero #cc1101 #nrf24l01 #esp32 #wardriving",
+      "published": "2026-12-24T19:12:42+00:00"
+    },
+    {
+      "id": "tJYYJjp-X_4",
+      "title": "I Tested the TypixDeck: Is This the Future of Pocket Linux?",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "id": "8pvWaCddSPc",
+      "title": "Cardputer Zero Node Identification",
+      "published": "2026-12-24T14:00:34+00:00"
+    },
     {
       "id": "I---H9K-O0U",
       "title": "Cardputer Zero With Battery Pack",
       "published": "2026-12-24T11:00:11+00:00"
-    },
-    {
-      "id": "Mb0c3KFEJFo",
-      "title": "Pingequa Scout Cap Quartermaster Node",
-      "published": "2026-12-24T08:00:03+00:00"
-    },
-    {
-      "id": "NS4ZNB9Fryk",
-      "title": "TypixDeck Pocket Cyberdeck #raspberrypi #cyberdeck",
-      "published": "2026-12-24T05:00:35+00:00"
-    },
-    {
-      "id": "6M6VPv3AYbk",
-      "title": "Seeed Studio Wio Terminal #seeedstudio",
-      "published": "2026-12-23T23:10:37+00:00"
-    },
-    {
-      "id": "ZUK8pJfsBtM",
-      "title": "ESP32-P4 Knob Wall Clock",
-      "published": "2026-12-23T20:35:43+00:00"
     }
   ]
 }

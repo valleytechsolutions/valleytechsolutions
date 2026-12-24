@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="586 stars and 68 forks received across 28 original public repositories. 296 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="593 stars and 68 forks received across 28 original public repositories. 299 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=bdb0f49367290b38" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=ce56c37d848c6f27" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=c52142de2deb6ed9" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=109102c1c415b66b" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -132,9 +132,9 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 75 |
-| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 61 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 55 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 76 |
+| <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 62 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 59 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 55 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 40 |
@@ -145,7 +145,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 20 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 19 |
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 15 |
-| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 10 |
+| <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 11 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 7 |
@@ -242,11 +242,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=K2qHZ5fr_HE">CYD BATTERY GPS BOARD #ESP32 #CYD</a> <sub>2026-12-24</sub></li>
+<li><a href="https://www.youtube.com/watch?v=KX3yXr3IyRE">Justcallmekoko&#x27;s BFFB 2 #flipperzero #cc1101 #nrf24l01 #esp32 #wardriving</a> <sub>2026-12-24</sub></li>
+<li><a href="https://www.youtube.com/watch?v=tJYYJjp-X_4">I Tested the TypixDeck: Is This the Future of Pocket Linux?</a> <sub>2026-12-24</sub></li>
+<li><a href="https://www.youtube.com/watch?v=8pvWaCddSPc">Cardputer Zero Node Identification</a> <sub>2026-12-24</sub></li>
 <li><a href="https://www.youtube.com/watch?v=I---H9K-O0U">Cardputer Zero With Battery Pack</a> <sub>2026-12-24</sub></li>
-<li><a href="https://www.youtube.com/watch?v=Mb0c3KFEJFo">Pingequa Scout Cap Quartermaster Node</a> <sub>2026-12-24</sub></li>
-<li><a href="https://www.youtube.com/watch?v=NS4ZNB9Fryk">TypixDeck Pocket Cyberdeck #raspberrypi #cyberdeck</a> <sub>2026-12-24</sub></li>
-<li><a href="https://www.youtube.com/watch?v=6M6VPv3AYbk">Seeed Studio Wio Terminal #seeedstudio</a> <sub>2026-12-23</sub></li>
-<li><a href="https://www.youtube.com/watch?v=ZUK8pJfsBtM">ESP32-P4 Knob Wall Clock</a> <sub>2026-12-23</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
