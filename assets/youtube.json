@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-24T06:00:21.013244+00:00",
+  "checked": "2026-12-24T13:50:09.896760+00:00",
   "entries": [
+    {
+      "id": "I---H9K-O0U",
+      "title": "Cardputer Zero With Battery Pack",
+      "published": "2026-12-24T11:00:11+00:00"
+    },
+    {
+      "id": "Mb0c3KFEJFo",
+      "title": "Pingequa Scout Cap Quartermaster Node",
+      "published": "2026-12-24T08:00:03+00:00"
+    },
     {
       "id": "NS4ZNB9Fryk",
       "title": "TypixDeck Pocket Cyberdeck #raspberrypi #cyberdeck",
@@ -16,16 +26,6 @@
       "id": "ZUK8pJfsBtM",
       "title": "ESP32-P4 Knob Wall Clock",
       "published": "2026-12-23T20:35:43+00:00"
-    },
-    {
-      "id": "H5cwcXEFJbI",
-      "title": "ESP-Mosiaco Espressif's NEW ESP32-S31 iOT Device",
-      "published": "2026-12-23T16:00:02+00:00"
-    },
-    {
-      "id": "S9m2gtHkSLk",
-      "title": "Waveshare 1.75in Amoled #esp32",
-      "published": "2026-12-23T11:00:34+00:00"
     }
   ]
 }
