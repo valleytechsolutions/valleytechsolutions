@@ -1,31 +1,31 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-24T22:51:34.973423+00:00",
+  "checked": "2026-12-25T13:43:33.087136+00:00",
   "entries": [
+    {
+      "id": "J57jE2HzC2g",
+      "title": "New HALEHOUND MINI #ESP32 #HALEHOUND",
+      "published": "2026-12-25T11:00:17+00:00"
+    },
+    {
+      "id": "xh93ZiBUIm0",
+      "title": "Biscuit Pro X Crypt V2 Wardriving",
+      "published": "2026-12-25T06:30:12+00:00"
+    },
+    {
+      "id": "N3tCkhTMYtI",
+      "title": "Favorite Lockpick Set of 2026",
+      "published": "2026-12-25T05:00:37+00:00"
+    },
+    {
+      "id": "EdNAkhiP66c",
+      "title": "TypixDeck Pocket Computer",
+      "published": "2026-12-25T02:00:36+00:00"
+    },
     {
       "id": "K2qHZ5fr_HE",
       "title": "CYD BATTERY GPS BOARD #ESP32 #CYD",
       "published": "2026-12-24T22:30:11+00:00"
-    },
-    {
-      "id": "KX3yXr3IyRE",
-      "title": "Justcallmekoko's BFFB 2 #flipperzero #cc1101 #nrf24l01 #esp32 #wardriving",
-      "published": "2026-12-24T19:12:42+00:00"
-    },
-    {
-      "id": "tJYYJjp-X_4",
-      "title": "I Tested the TypixDeck: Is This the Future of Pocket Linux?",
-      "published": "2026-12-24T16:00:00+00:00"
-    },
-    {
-      "id": "8pvWaCddSPc",
-      "title": "Cardputer Zero Node Identification",
-      "published": "2026-12-24T14:00:34+00:00"
-    },
-    {
-      "id": "I---H9K-O0U",
-      "title": "Cardputer Zero With Battery Pack",
-      "published": "2026-12-24T11:00:11+00:00"
     }
   ]
 }
