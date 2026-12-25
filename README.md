@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="595 stars and 68 forks received across 28 original public repositories. 301 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="595 stars and 69 forks received across 28 original public repositories. 301 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=0be44edb7de148fc" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=b5e1a39cc9922956" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -242,11 +242,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=pYDM3RXVd98">TOP 5 HACKING GADGETS OF 2026</a> <sub>2026-12-25</sub></li>
 <li><a href="https://www.youtube.com/watch?v=J57jE2HzC2g">New HALEHOUND MINI #ESP32 #HALEHOUND</a> <sub>2026-12-25</sub></li>
 <li><a href="https://www.youtube.com/watch?v=xh93ZiBUIm0">Biscuit Pro X Crypt V2 Wardriving</a> <sub>2026-12-25</sub></li>
 <li><a href="https://www.youtube.com/watch?v=N3tCkhTMYtI">Favorite Lockpick Set of 2026</a> <sub>2026-12-25</sub></li>
 <li><a href="https://www.youtube.com/watch?v=EdNAkhiP66c">TypixDeck Pocket Computer</a> <sub>2026-12-25</sub></li>
-<li><a href="https://www.youtube.com/watch?v=K2qHZ5fr_HE">CYD BATTERY GPS BOARD #ESP32 #CYD</a> <sub>2026-12-24</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
