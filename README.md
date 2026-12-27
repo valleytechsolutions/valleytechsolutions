@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="603 stars and 69 forks received across 28 original public repositories. 307 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="603 stars and 69 forks received across 28 original public repositories. 309 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=ecb36ef8bbc8097d" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=aa2d47be80cd0ba5" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=4c25615254b4c2cc" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=63cc26542671b62a" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -243,11 +243,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=95IxOpXeNXg">Seeed Studio L2 Pro #seeed #esp32 #lora</a> <sub>2026-12-27</sub></li>
 <li><a href="https://www.youtube.com/watch?v=LsF1iXN0wNc">WirelessTag Esp32-S31 Tiny #esp32 #makerpropaganda</a> <sub>2026-12-26</sub></li>
 <li><a href="https://www.youtube.com/watch?v=jylCXdWhUGU">M5stack Card Keyboard</a> <sub>2026-12-26</sub></li>
 <li><a href="https://www.youtube.com/watch?v=d3w3d6Yhdws">Esp32-C5 Pingequa Cardputer</a> <sub>2026-12-26</sub></li>
 <li><a href="https://www.youtube.com/watch?v=WqXkBS71VYQ">NyanBox in 2026</a> <sub>2026-12-26</sub></li>
-<li><a href="https://www.youtube.com/watch?v=VKaM5CymFQQ">Best E-Paper Display for Pi Zero #raspberrypi #waveshare</a> <sub>2026-12-26</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 

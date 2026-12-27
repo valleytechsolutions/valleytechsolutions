@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-26T21:47:38.990040+00:00",
+  "checked": "2026-12-27T13:13:56.626019+00:00",
   "entries": [
+    {
+      "id": "95IxOpXeNXg",
+      "title": "Seeed Studio L2 Pro #seeed #esp32 #lora",
+      "published": "2026-12-27T05:00:05+00:00"
+    },
     {
       "id": "LsF1iXN0wNc",
       "title": "WirelessTag Esp32-S31 Tiny #esp32 #makerpropaganda",
@@ -21,11 +26,6 @@
       "id": "WqXkBS71VYQ",
       "title": "NyanBox in 2026",
       "published": "2026-12-26T04:16:23+00:00"
-    },
-    {
-      "id": "VKaM5CymFQQ",
-      "title": "Best E-Paper Display for Pi Zero #raspberrypi #waveshare",
-      "published": "2026-12-26T02:18:01+00:00"
     }
   ]
 }
