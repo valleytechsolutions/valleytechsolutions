@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-27T13:13:56.626019+00:00",
+  "checked": "2026-12-27T22:14:41.081838+00:00",
   "entries": [
+    {
+      "id": "afo_or3b2Cc",
+      "title": "I am Dog Dad",
+      "published": "2026-12-27T18:43:48+00:00"
+    },
+    {
+      "id": "NALacKrYV7Q",
+      "title": "HellzGate C5 Xiao C5 Cluster #seeed #esp32",
+      "published": "2026-12-27T18:27:49+00:00"
+    },
     {
       "id": "95IxOpXeNXg",
       "title": "Seeed Studio L2 Pro #seeed #esp32 #lora",
@@ -16,16 +26,6 @@
       "id": "jylCXdWhUGU",
       "title": "M5stack Card Keyboard",
       "published": "2026-12-26T17:00:27+00:00"
-    },
-    {
-      "id": "d3w3d6Yhdws",
-      "title": "Esp32-C5 Pingequa Cardputer",
-      "published": "2026-12-26T11:00:08+00:00"
-    },
-    {
-      "id": "WqXkBS71VYQ",
-      "title": "NyanBox in 2026",
-      "published": "2026-12-26T04:16:23+00:00"
     }
   ]
 }
