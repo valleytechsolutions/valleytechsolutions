@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="604 stars and 69 forks received across 28 original public repositories. 309 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="604 stars and 69 forks received across 28 original public repositories. 310 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=22e67bf53d6743a6" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=251b42b6bc174b56" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=63cc26542671b62a" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=9f97639361056faa" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -207,9 +207,9 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
+<li><a href="https://github.com/HighCodeh/TentacleOS/pull/175">HighCodeh/TentacleOS#175</a> · feat(quartermaster): add native wardriving, alerts and receiver app</li>
 <li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.14</li>
 <li><a href="https://github.com/7h30th3r0n3/Evil-M5Project/pull/179">7h30th3r0n3/Evil-M5Project#179</a> · Add ToughC5 board bring-up check</li>
-<li><a href="https://github.com/HighCodeh/TentacleOS/pull/175">HighCodeh/TentacleOS#175</a> · feat(quartermaster): add native wardriving, alerts and receiver app</li>
 <li><a href="https://github.com/bmorcelli/Launcher/pull/528">bmorcelli/Launcher#528</a> · Add M5Stack ToughC5 support</li>
 </ul>
 
