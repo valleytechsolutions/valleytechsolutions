@@ -1,7 +1,22 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-28T22:25:39.459869+00:00",
+  "checked": "2026-12-29T19:56:12.055281+00:00",
   "entries": [
+    {
+      "id": "m4BZ2dEesgw",
+      "title": "Pingequa Scout Cap Fully Compatible",
+      "published": "2026-12-29T17:36:27+00:00"
+    },
+    {
+      "id": "Y35_jTx_j7I",
+      "title": "M5stack New Chain Captain - ESP32-S3",
+      "published": "2026-12-29T16:00:39+00:00"
+    },
+    {
+      "id": "lb3E53E7HCI",
+      "title": "Taking Apart The Cardputer Zero",
+      "published": "2026-12-29T04:58:54+00:00"
+    },
     {
       "id": "VRU3vuMz9ZY",
       "title": "Biscuit Pro & Ultra Restock at 6pm eastern",
@@ -11,21 +26,6 @@
       "id": "nLB5qHfGNJM",
       "title": "Quectel LG290P RTK Module",
       "published": "2026-12-28T20:36:19+00:00"
-    },
-    {
-      "id": "kdFbCEoMovs",
-      "title": "Halehound X Pingequa - MINI Halehound",
-      "published": "2026-12-28T15:30:08+00:00"
-    },
-    {
-      "id": "eBdJdw-h_14",
-      "title": "ADSBEE 1090-U Dualband ADSB Reciever",
-      "published": "2026-12-28T00:39:56+00:00"
-    },
-    {
-      "id": "afo_or3b2Cc",
-      "title": "I am Dog Dad",
-      "published": "2026-12-27T18:43:48+00:00"
     }
   ]
 }

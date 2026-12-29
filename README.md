@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="607 stars and 69 forks received across 28 original public repositories. 309 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="610 stars and 69 forks received across 28 original public repositories. 310 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=742b5077569e5f3b" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=e00fdf531f5a3278" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=9f97639361056faa" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=22c16b382694b2c0" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -132,14 +132,14 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 79 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 80 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 66 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 59 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 60 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 57 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 40 |
+| <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 36 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
-| <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 35 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 28 |
 | <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 27 |
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 21 |
@@ -168,13 +168,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/firmware">firmware</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/quartermaster-lite">quartermaster-lite</a> | 2 |
 | <a href="https://github.com/valleytechsolutions/scout-cap-firmware">scout-cap-firmware</a> <sub>fork</sub> | 2 |
+| <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 2 |
 | <a href="https://github.com/valleytechsolutions/CardPuterZeroOS">CardPuterZeroOS</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/Dragon-Detector-P4-Firmware">Dragon-Detector-P4-Firmware</a> | 1 |
 | <a href="https://github.com/valleytechsolutions/Evil-M5Project">Evil-M5Project</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/packages">packages</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/poom_nfc">poom_nfc</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/Quartermaster-Highboy">Quartermaster-Highboy</a> <sub>fork</sub> | 1 |
-| <a href="https://github.com/valleytechsolutions/SquachWatch-CYD">SquachWatch-CYD</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/the_poom">the_poom</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/wifipineapplepager-themes">wifipineapplepager-themes</a> <sub>fork</sub> | 1 |
 | <a href="https://github.com/valleytechsolutions/esp32-c5-companion">esp32-c5-companion</a> <sub>fork</sub> | 0 |
@@ -243,11 +243,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=m4BZ2dEesgw">Pingequa Scout Cap Fully Compatible</a> <sub>2026-12-29</sub></li>
+<li><a href="https://www.youtube.com/watch?v=Y35_jTx_j7I">M5stack New Chain Captain - ESP32-S3</a> <sub>2026-12-29</sub></li>
+<li><a href="https://www.youtube.com/watch?v=lb3E53E7HCI">Taking Apart The Cardputer Zero</a> <sub>2026-12-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=VRU3vuMz9ZY">Biscuit Pro &amp; Ultra Restock at 6pm eastern</a> <sub>2026-12-28</sub></li>
 <li><a href="https://www.youtube.com/watch?v=nLB5qHfGNJM">Quectel LG290P RTK Module</a> <sub>2026-12-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=kdFbCEoMovs">Halehound X Pingequa - MINI Halehound</a> <sub>2026-12-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=eBdJdw-h_14">ADSBEE 1090-U Dualband ADSB Reciever</a> <sub>2026-12-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=afo_or3b2Cc">I am Dog Dad</a> <sub>2026-12-27</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
