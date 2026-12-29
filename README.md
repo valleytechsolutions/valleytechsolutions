@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=38c7c8a9138435ec" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=742b5077569e5f3b" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -187,7 +187,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**37 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**11 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**38 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**12 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 ### Projects I’ve contributed to
 
@@ -197,7 +197,7 @@ Public projects where my pull requests have been merged.
 | --- | ---: | --- |
 | [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [4](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3A7h30th3r0n3%2FRaspyjack) | [#124](https://github.com/7h30th3r0n3/Raspyjack/pull/124) |
 | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) | [6](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Abmorcelli%2FLauncher) | [#528](https://github.com/bmorcelli/Launcher/pull/528) |
-| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [22](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#2008](https://github.com/CardputerZero/packages/pull/2008) |
+| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [23](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#2086](https://github.com/CardputerZero/packages/pull/2086) |
 | [pingequalab/esp32-c5-companion](https://github.com/pingequalab/esp32-c5-companion) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Apingequalab%2Fesp32-c5-companion) | [#1](https://github.com/pingequalab/esp32-c5-companion/pull/1) |
 | [pingequalab/scout-cap-firmware](https://github.com/pingequalab/scout-cap-firmware) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Apingequalab%2Fscout-cap-firmware) | [#1](https://github.com/pingequalab/scout-cap-firmware/pull/1) |
 | [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Askizzophrenic%2FSquachWatch-CYD) | [#170](https://github.com/skizzophrenic/SquachWatch-CYD/pull/170) |
@@ -207,10 +207,10 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
+<li><a href="https://github.com/pingequalab/scout-cap-firmware/pull/2">pingequalab/scout-cap-firmware#2</a> · Point CardputerZero users to current Companion installation</li>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.15</li>
 <li><a href="https://github.com/HighCodeh/TentacleOS/pull/175">HighCodeh/TentacleOS#175</a> · feat(quartermaster): add native wardriving, alerts and receiver app</li>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.14</li>
 <li><a href="https://github.com/7h30th3r0n3/Evil-M5Project/pull/179">7h30th3r0n3/Evil-M5Project#179</a> · Add ToughC5 board bring-up check</li>
-<li><a href="https://github.com/therezor/CardPuterZeroOS/pull/70">therezor/CardPuterZeroOS#70</a> · Shell: restart the idle timeout when a foreground session hold ends</li>
 </ul>
 
 </details>
