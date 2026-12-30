@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-29T19:56:12.055281+00:00",
+  "checked": "2026-12-30T19:29:29.197064+00:00",
   "entries": [
+    {
+      "id": "ckX0zFLLrTs",
+      "title": "ADS BEE 1090U Dual-Band ADSB Reciever",
+      "published": "2026-12-30T16:00:35+00:00"
+    },
     {
       "id": "m4BZ2dEesgw",
       "title": "Pingequa Scout Cap Fully Compatible",
@@ -21,11 +26,6 @@
       "id": "VRU3vuMz9ZY",
       "title": "Biscuit Pro & Ultra Restock at 6pm eastern",
       "published": "2026-12-28T22:06:55+00:00"
-    },
-    {
-      "id": "nLB5qHfGNJM",
-      "title": "Quectel LG290P RTK Module",
-      "published": "2026-12-28T20:36:19+00:00"
     }
   ]
 }

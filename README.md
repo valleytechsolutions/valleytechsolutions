@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="611 stars and 70 forks received across 28 original public repositories. 312 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="617 stars and 70 forks received across 28 original public repositories. 314 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=6c5264fe1e216f6d" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=536656955e59e031" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=22c16b382694b2c0" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=0c9a3aec5e982f23" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -132,18 +132,18 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 80 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 81 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 66 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 60 |
-| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 58 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 62 |
+| <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 59 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 40 |
 | <a href="https://github.com/valleytechsolutions/Skid-Detector">Skid-Detector</a> | 36 |
 | <a href="https://github.com/valleytechsolutions/PALPack">PALPack</a> | 35 |
+| <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 28 |
 | <a href="https://github.com/valleytechsolutions/Xiao-ESP32-S3-Spy-Cam">Xiao-ESP32-S3-Spy-Cam</a> | 28 |
-| <a href="https://github.com/valleytechsolutions/black-wire-pinouts">black-wire-pinouts</a> | 27 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 21 |
 | <a href="https://github.com/valleytechsolutions/valleytechsolutions">valleytechsolutions</a> | 21 |
-| <a href="https://github.com/valleytechsolutions/Quartermaster-Desktop">Quartermaster-Desktop</a> | 20 |
 | <a href="https://github.com/valleytechsolutions/Dash-Chan">Dash-Chan</a> | 15 |
 | <a href="https://github.com/valleytechsolutions/TestAlert-CYD">TestAlert-CYD</a> | 11 |
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 8 |
@@ -187,7 +187,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <!-- CONTRIBUTIONS:START -->
 
-[**38 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**12 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
+[**39 merged upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged) · [**12 open upstream**](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Aopen)
 
 ### Projects I’ve contributed to
 
@@ -197,7 +197,7 @@ Public projects where my pull requests have been merged.
 | --- | ---: | --- |
 | [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) | [4](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3A7h30th3r0n3%2FRaspyjack) | [#124](https://github.com/7h30th3r0n3/Raspyjack/pull/124) |
 | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) | [6](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Abmorcelli%2FLauncher) | [#528](https://github.com/bmorcelli/Launcher/pull/528) |
-| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [23](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#2086](https://github.com/CardputerZero/packages/pull/2086) |
+| [CardputerZero/packages](https://github.com/CardputerZero/packages) | [24](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3ACardputerZero%2Fpackages) | [#2119](https://github.com/CardputerZero/packages/pull/2119) |
 | [pingequalab/esp32-c5-companion](https://github.com/pingequalab/esp32-c5-companion) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Apingequalab%2Fesp32-c5-companion) | [#1](https://github.com/pingequalab/esp32-c5-companion/pull/1) |
 | [pingequalab/scout-cap-firmware](https://github.com/pingequalab/scout-cap-firmware) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Apingequalab%2Fscout-cap-firmware) | [#1](https://github.com/pingequalab/scout-cap-firmware/pull/1) |
 | [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [1](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Avalleytechsolutions+-user%3Avalleytechsolutions+is%3Apublic+is%3Amerged+repo%3Askizzophrenic%2FSquachWatch-CYD) | [#170](https://github.com/skizzophrenic/SquachWatch-CYD/pull/170) |
@@ -207,8 +207,8 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
+<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.16</li>
 <li><a href="https://github.com/pingequalab/scout-cap-firmware/pull/2">pingequalab/scout-cap-firmware#2</a> · Point CardputerZero users to current Companion installation</li>
-<li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.15</li>
 <li><a href="https://github.com/HighCodeh/TentacleOS/pull/175">HighCodeh/TentacleOS#175</a> · feat(quartermaster): add native wardriving, alerts and receiver app</li>
 <li><a href="https://github.com/7h30th3r0n3/Evil-M5Project/pull/179">7h30th3r0n3/Evil-M5Project#179</a> · Add ToughC5 board bring-up check</li>
 </ul>
@@ -243,11 +243,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=ckX0zFLLrTs">ADS BEE 1090U Dual-Band ADSB Reciever</a> <sub>2026-12-30</sub></li>
 <li><a href="https://www.youtube.com/watch?v=m4BZ2dEesgw">Pingequa Scout Cap Fully Compatible</a> <sub>2026-12-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=Y35_jTx_j7I">M5stack New Chain Captain - ESP32-S3</a> <sub>2026-12-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=lb3E53E7HCI">Taking Apart The Cardputer Zero</a> <sub>2026-12-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=VRU3vuMz9ZY">Biscuit Pro &amp; Ultra Restock at 6pm eastern</a> <sub>2026-12-28</sub></li>
-<li><a href="https://www.youtube.com/watch?v=nLB5qHfGNJM">Quectel LG290P RTK Module</a> <sub>2026-12-28</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
