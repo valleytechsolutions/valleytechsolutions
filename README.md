@@ -8,7 +8,7 @@
   <a href="https://github.com/valleytechsolutions?tab=repositories&amp;sort=stargazers">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats-mobile.svg"/>
-      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="617 stars and 70 forks received across 28 original public repositories. 314 GitHub followers."/>
+      <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/github-stats.svg" width="800" alt="620 stars and 71 forks received across 28 original public repositories. 314 GitHub followers."/>
     </picture>
   </a>
 </p>
@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=536656955e59e031" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=6ab3bc53b46c8c85" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=0c9a3aec5e982f23" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=a7fb9ae1de2d7757" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -132,9 +132,9 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 | Public repository | Stars |
 | --- | ---: |
-| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 81 |
+| <a href="https://github.com/valleytechsolutions/Quartermaster">Quartermaster</a> | 82 |
 | <a href="https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide">BWM-Technical-Reference-Guide</a> | 66 |
-| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 62 |
+| <a href="https://github.com/valleytechsolutions/Dragon-Detector">Dragon-Detector</a> | 63 |
 | <a href="https://github.com/valleytechsolutions/LORA-Tunnel">LORA-Tunnel</a> | 59 |
 | <a href="https://github.com/valleytechsolutions/CardConverter">CardConverter</a> | 52 |
 | <a href="https://github.com/valleytechsolutions/Flock-Noir">Flock-Noir</a> | 40 |
@@ -149,8 +149,8 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 | <a href="https://github.com/valleytechsolutions/ESP32-S3-TFT-Feather-Ghost-Runner">ESP32-S3-TFT-Feather-Ghost-Runner</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/KALCARD">KALCARD</a> | 8 |
 | <a href="https://github.com/valleytechsolutions/M5STACK-PAPER-MONO-BOOKS">M5STACK-PAPER-MONO-BOOKS</a> | 8 |
+| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 6 |
 | <a href="https://github.com/valleytechsolutions/Q-Marauder">Q-Marauder</a> | 6 |
-| <a href="https://github.com/valleytechsolutions/CardConverter-V2">CardConverter-V2</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/ESP32Marauder">ESP32Marauder</a> <sub>fork</sub> | 5 |
 | <a href="https://github.com/valleytechsolutions/Pirate-Box">Pirate-Box</a> | 5 |
 | <a href="https://github.com/valleytechsolutions/Raspyjack">Raspyjack</a> <sub>fork</sub> | 5 |
@@ -207,10 +207,10 @@ Public projects where my pull requests have been merged.
 <summary>Open pull requests</summary>
 
 <ul>
+<li><a href="https://github.com/7h30th3r0n3/Evil-M5Project/pull/178">7h30th3r0n3/Evil-M5Project#178</a> · Add ES3C28P board bring-up example</li>
 <li><a href="https://github.com/7h30th3r0n3/Raspyjack/pull/132">7h30th3r0n3/Raspyjack#132</a> · Update bundled Quartermaster to 1.5.16</li>
 <li><a href="https://github.com/pingequalab/scout-cap-firmware/pull/2">pingequalab/scout-cap-firmware#2</a> · Point CardputerZero users to current Companion installation</li>
 <li><a href="https://github.com/HighCodeh/TentacleOS/pull/175">HighCodeh/TentacleOS#175</a> · feat(quartermaster): add native wardriving, alerts and receiver app</li>
-<li><a href="https://github.com/7h30th3r0n3/Evil-M5Project/pull/179">7h30th3r0n3/Evil-M5Project#179</a> · Add ToughC5 board bring-up check</li>
 </ul>
 
 </details>
