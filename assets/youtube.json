@@ -1,7 +1,12 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-30T19:29:29.197064+00:00",
+  "checked": "2026-12-31T19:48:57.482783+00:00",
   "entries": [
+    {
+      "id": "tUl4CYdXwK4",
+      "title": "Arduino UNO Q Cardputer Is Coming: Everything We Know About M5Stack's Handheld",
+      "published": "2026-12-31T16:00:07+00:00"
+    },
     {
       "id": "ckX0zFLLrTs",
       "title": "ADS BEE 1090U Dual-Band ADSB Reciever",
@@ -21,11 +26,6 @@
       "id": "lb3E53E7HCI",
       "title": "Taking Apart The Cardputer Zero",
       "published": "2026-12-29T04:58:54+00:00"
-    },
-    {
-      "id": "VRU3vuMz9ZY",
-      "title": "Biscuit Pro & Ultra Restock at 6pm eastern",
-      "published": "2026-12-28T22:06:55+00:00"
     }
   ]
 }

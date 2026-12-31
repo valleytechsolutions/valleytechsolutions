@@ -108,13 +108,13 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=6ab3bc53b46c8c85" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=dc877e84c01fdfb5" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://wigle.net/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=a7fb9ae1de2d7757" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wigle.png?v=f6256148a3807f58" width="400" alt="WiGLE Wi-Fi networks found by valleytechsolutions"/>
   </a>
 </p>
 
@@ -243,11 +243,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
+<li><a href="https://www.youtube.com/watch?v=tUl4CYdXwK4">Arduino UNO Q Cardputer Is Coming: Everything We Know About M5Stack&#x27;s Handheld</a> <sub>2026-12-31</sub></li>
 <li><a href="https://www.youtube.com/watch?v=ckX0zFLLrTs">ADS BEE 1090U Dual-Band ADSB Reciever</a> <sub>2026-12-30</sub></li>
 <li><a href="https://www.youtube.com/watch?v=m4BZ2dEesgw">Pingequa Scout Cap Fully Compatible</a> <sub>2026-12-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=Y35_jTx_j7I">M5stack New Chain Captain - ESP32-S3</a> <sub>2026-12-29</sub></li>
 <li><a href="https://www.youtube.com/watch?v=lb3E53E7HCI">Taking Apart The Cardputer Zero</a> <sub>2026-12-29</sub></li>
-<li><a href="https://www.youtube.com/watch?v=VRU3vuMz9ZY">Biscuit Pro &amp; Ultra Restock at 6pm eastern</a> <sub>2026-12-28</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
