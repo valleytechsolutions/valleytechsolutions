@@ -1,7 +1,17 @@
 {
   "channel": "UCTEwUEqrf_OQ0lV4rbO_Beg",
-  "checked": "2026-12-31T19:48:57.482783+00:00",
+  "checked": "2027-01-01T19:50:30.688746+00:00",
   "entries": [
+    {
+      "id": "g4f8F1d5020",
+      "title": "Quartermaster Lite",
+      "published": "2027-01-01T18:32:21+00:00"
+    },
+    {
+      "id": "3uSVUY7_GU4",
+      "title": "JUSTCALLMEKOKO CPZ Hub #m5stack #cardputerzero",
+      "published": "2027-01-01T17:16:55+00:00"
+    },
     {
       "id": "tUl4CYdXwK4",
       "title": "Arduino UNO Q Cardputer Is Coming: Everything We Know About M5Stack's Handheld",
@@ -16,16 +26,6 @@
       "id": "m4BZ2dEesgw",
       "title": "Pingequa Scout Cap Fully Compatible",
       "published": "2026-12-29T17:36:27+00:00"
-    },
-    {
-      "id": "Y35_jTx_j7I",
-      "title": "M5stack New Chain Captain - ESP32-S3",
-      "published": "2026-12-29T16:00:39+00:00"
-    },
-    {
-      "id": "lb3E53E7HCI",
-      "title": "Taking Apart The Cardputer Zero",
-      "published": "2026-12-29T04:58:54+00:00"
     }
   ]
 }
