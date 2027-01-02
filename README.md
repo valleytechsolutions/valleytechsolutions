@@ -108,7 +108,7 @@ Track Wi-Fi and Bluetooth signal strength or make a custom image badge for your 
 
 <p align="center">
   <a href="https://wdgwars.pl/">
-    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=a5f16698c70697dc" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
+    <img src="https://raw.githubusercontent.com/valleytechsolutions/valleytechsolutions/main/assets/wdgwars.svg?v=31364c9fd452faa2" width="480" alt="Valleytechsolutions on WDGWars — level, Wi-Fi, Bluetooth and total discoveries"/>
   </a>
 </p>
 
@@ -243,11 +243,11 @@ Public projects where my pull requests have been merged.
 
 <!-- YOUTUBE:START -->
 <ul>
-<li><a href="https://www.youtube.com/watch?v=g4f8F1d5020">Quartermaster Lite</a> <sub>2027-01-01</sub></li>
-<li><a href="https://www.youtube.com/watch?v=3uSVUY7_GU4">JUSTCALLMEKOKO CPZ Hub #m5stack #cardputerzero</a> <sub>2027-01-01</sub></li>
-<li><a href="https://www.youtube.com/watch?v=tUl4CYdXwK4">Arduino UNO Q Cardputer Is Coming: Everything We Know About M5Stack&#x27;s Handheld</a> <sub>2026-12-31</sub></li>
-<li><a href="https://www.youtube.com/watch?v=ckX0zFLLrTs">ADS BEE 1090U Dual-Band ADSB Reciever</a> <sub>2026-12-30</sub></li>
-<li><a href="https://www.youtube.com/watch?v=m4BZ2dEesgw">Pingequa Scout Cap Fully Compatible</a> <sub>2026-12-29</sub></li>
+<li><a href="https://www.youtube.com/watch?v=Qz09WoqD7wE">Banana Pi CM6 #bananapi #raspberrypi</a> <sub>2027-01-02</sub></li>
+<li><a href="https://www.youtube.com/watch?v=g-QBg79ZiLU">M5stack Core P4x</a> <sub>2027-01-02</sub></li>
+<li><a href="https://www.youtube.com/watch?v=6eaFNMA_zIs">Biscuit Crumb By Biscuit Shop #countersurviellence #esp32</a> <sub>2027-01-02</sub></li>
+<li><a href="https://www.youtube.com/watch?v=CWDKjln5B-8">Quartermaster-Lite Scanning Real Time Channel Analyzer</a> <sub>2027-01-02</sub></li>
+<li><a href="https://www.youtube.com/watch?v=SGQ75jb3mSk">Wireless Tag ESP32-S31 Tiny</a> <sub>2027-01-01</sub></li>
 </ul>
 <!-- YOUTUBE:END -->
 
